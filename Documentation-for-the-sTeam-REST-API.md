@@ -53,9 +53,9 @@ JSON.stringify(Authorization: 'Basic '+window.btoa(userid + ":" + password));
 
 ## Creating Documents
 
-https://dev-back1.techgrind.asia:444/documents/create
-
 METHOD [PUT]
+
+Request URL: https://dev-back1.techgrind.asia:444/documents/create
 
 ##### Parameters
 
@@ -64,4 +64,20 @@ Name | Type | Example
 mode | String | EmptyDocument
 object | Number | 1773
 env | Number | 1773
+
+##### Example
+
+https://dev-back1.techgrind.asia:444/documents/create?mode=EmptyDocument&object=11773&env=11773
+
+## Uploading Documents
+
+METHOD [POST]
+
+Request URL: https://dev-back1.techgrind.asia:444/scripts/upload.pike
+
+#### Request Payload
+
+
+https://dev-back1.techgrind.asia:444/home/user_name/object_name
+
 
