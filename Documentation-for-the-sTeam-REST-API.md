@@ -77,7 +77,35 @@ Request URL: https://dev-back1.techgrind.asia:444/scripts/upload.pike
 
 #### Request Payload
 
+Content-Disposition | Name | Example
+------------------- | ---- | -------
+form-data | name="environment" | 11773&env=11773
 
-https://dev-back1.techgrind.asia:444/home/user_name/object_name
+form-data | name="URL"; filename="temp.txt" | hello this is a test document
+
+form-data | name="name" | temp.txt
+
+form-data | name="objdesc" | temp
+
+form-data | name="mimetype" | text/plain
+
+## Viewing Documents
+
+METHOD [GET]
+
+Request URL : https://dev-back1.techgrind.asia:444/home/user_name/object_name
+
+#### Response
+
+Contents of the object with appropriate mime-type
+
+#### Example
+
+https://dev-back1.techgrind.asia:444/home/user_name/temp.txt
+
+__returns__
+
+this is a test document
+
 
 
