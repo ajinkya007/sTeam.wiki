@@ -80,13 +80,9 @@ Request URL: https://dev-back1.techgrind.asia:444/scripts/upload.pike
 Content-Disposition | Name | Example
 ------------------- | ---- | -------
 form-data | name="environment" | 11773&env=11773
-
 form-data | name="URL"; filename="temp.txt" | hello this is a test document
-
 form-data | name="name" | temp.txt
-
 form-data | name="objdesc" | temp
-
 form-data | name="mimetype" | text/plain
 
 ## Viewing Documents
