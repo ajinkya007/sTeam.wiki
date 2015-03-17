@@ -51,5 +51,18 @@ curl -D- -X GET -H "Authorization: Basic dGVtcDp0ZW1w" -H "Content-Type: applica
 JSON.stringify(Authorization: 'Basic '+window.btoa(userid + ":" + password));
 ````
 
-## Submitting Events
+## Creating Documents
+
+https://dev-back1.techgrind.asia:444/documents/create
+
+METHOD [PUT]
+
+##### Parameters
+
+Name | Type | Example
+---- | ---- | -------
+
+mode | String | EmptyDocument
+object | Number | 1773
+env | Number | 1773
 
