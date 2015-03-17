@@ -97,11 +97,12 @@ Contents of the object with appropriate mime-type
 
 #### Example
 
-https://dev-back1.techgrind.asia:444/home/user_name/temp.txt
+https://dev-back1.techgrind.asia:444/home/dolftax/temp.txt
 
 __returns__
 
 this is a test document
 
+> Note: This assumes the user is already authenticated.
 
 
