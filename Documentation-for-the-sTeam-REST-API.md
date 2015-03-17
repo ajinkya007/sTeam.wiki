@@ -61,7 +61,6 @@ METHOD [PUT]
 
 Name | Type | Example
 ---- | ---- | -------
-
 mode | String | EmptyDocument
 object | Number | 1773
 env | Number | 1773
