@@ -51,11 +51,19 @@ curl -D- -X GET -H "Authorization: Basic dGVtcDp0ZW1w" -H "Content-Type: applica
 JSON.stringify(Authorization: 'Basic '+window.btoa(userid + ":" + password));
 ````
 
+## Create New Documents
+
+Request URI: 
+
 ## Viewing Documents
 
 METHOD [GET]
 
 Request URL :  http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/groups.{{group.name}}/{{document.name}}
+
+(OR)
+
+Request URL : http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/{{user.name}}/{{document.name}}
 
 #### Response
 
