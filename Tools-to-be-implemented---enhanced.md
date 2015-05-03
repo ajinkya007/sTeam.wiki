@@ -21,8 +21,10 @@ These are the various ideas on the enhancement of tools in sTeam collaboration p
 10.)Error-free installation of sTeam. (atleast add solutions to the error messages)
 
 In edit.pike 
-11.)Support for text editors(other than vim) for remote editing of database contents. 
+11.)Support for text editors(other than vim) for remote editing of database contents.
+ 
 12.)When doc is pike script, then compile it inside server. On fail, error should be presented to user. 
+
 13.)If edit client changes a document and is different, user should be alerted.
 
 14.)Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
