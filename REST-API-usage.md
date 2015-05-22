@@ -1,19 +1,18 @@
-> Base URL: http://dev-back1.techgrind.asia
+> Base URL: http://hostname
 
-> Resource URI: /scripts/rest.pike?request=
+> Resource URI: /REST/
+
+Note:
+- Each user has a workroom at /home/{{user.name}}/ and each group has a workarea at /home/{{group.name}}/
+- Groups can be nested. For instance {{maingroup}}.{{subgroup}}
 
 ## Register
 
-##### Request URL: http://dev-back1.techgrind.asia/scripts/rest.pike?request=register
+- Method: POST
 
-##### METHOD: POST
+- URL Params: register
 
-##### URL Params
-
-````
-request : "register"
-````
-##### Request payload [JSON]
+- Request payload
 
 ````
 {
@@ -24,283 +23,267 @@ request : "register"
 }
 ````
 
+- Response
+
+````
+{
+    "request-method": "POST",
+    "request": "register",
+    "me": {
+        "icon": {
+            "oid": 159,
+            "size": 778,
+            "path": "/images/doctypes/user_unknown.jpg",
+            "description": "",
+            "title": "",
+            "name": "user_unknown.jpg",
+            "mime_type": "image/jpeg",
+            "class": "Document"
+        },
+        "documents": 0,
+        "oid": 88,
+        "vsession": "0",
+        "id": "guest",
+        "path": "/guest",
+        "fullname": "User 1",
+        "description": "Guest is the guest user.",
+        "name": "guest",
+        "links": 0,
+        "class": "User"
+    },
+    "error": "request not found",
+    "__version": [
+        "2013-07-09-1",
+        "20150507 08:28:06"
+    ],
+    "__date": "20150520 15:22:30"
+}
+````
+
 ## Login
 
-##### Request URL: http://dev-back1.techgrind.asia/scripts/rest.pike?request=login
+- Method: GET
 
-##### METHOD: GET
+- URL Params: login
 
-##### Example call
+- Example call
 
 ````
-curl -D- -u temp:temp -X GET -H "Content-Type: application/json" Base URL : http://dev-back1.techgrind.asia/scripts/rest.pike?request=login
+curl -D- -u temp:temp -X GET -H "Content-Type: application/json" Base URL : http://hostname/REST/login
 ````
 
-##### Supplying the Authentication headers
+- Supplying the Authentication headers
 
 1. Build a string in form of username:password
 2. Base64 encode the string
 3. Supply an "Authorization" header with content "Basic " followed by the encoded string. For example, the string "temp:temp" encodes to "dGVtcDp0ZW1w" in base64, so you would make the request as follows.
 
 ````
-curl -D- -X GET -H "Authorization: Basic dGVtcDp0ZW1w" -H "Content-Type: application/json" "http://dev-back1.techgrind.asia/scripts/rest.pike?request=login"
+curl -D- -X GET -H "Authorization: Basic dGVtcDp0ZW1w" -H "Content-Type: application/json" "http://hostname/REST/login"
 ````
 
-> Note: String Generation Snippet
-
-> Ref: community-calendar/src/js/steam.coffee
+- Response
 
 ````
-JSON.stringify(Authorization: 'Basic '+window.btoa(userid + ":" + password));
+{
+    "request-method": "GET",
+    "me": {
+        "icon": {
+            "oid": 159,
+            "size": 778,
+            "path": "/images/doctypes/user_unknown.jpg",
+            "description": "",
+            "title": "",
+            "name": "user_unknown.jpg",
+            "mime_type": "image/jpeg",
+            "class": "Document"
+        },
+        "documents": 0,
+        "oid": 11111,
+        "vsession": "0",
+        "id": "username",
+        "path": "/username",
+        "fullname": "fullname",
+        "description": "temp",
+        "name": "name",
+        "links": 0,
+        "class": "User"
+    },
+    "error": "request not found",
+    "__date": "20150520 15:25:19",
+    "login": "login successful",
+    "request": "login",
+    "__version": [
+        "2013-07-09-1",
+        "20150507 08:28:06"
+    ]
+}
 ````
 
 ## Accessing a Room
 
-##### Request URL: http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/{{Room-name}}
+- Method: GET
 
-##### METHOD: GET
+- URL Params: /path/to/room
 
-#### URL Params
+- Response:
 
 ````
-request : /home/{{Room-name}}
-````
-
-##### Example Call: http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/Groups.gsoc 
-
- and the response contains me, inventory (list of documents in this room with their keys) and details of the requested object.
-    
-## Access a Document in a room
-
-##### Request URL: http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/{{ Room Name }}/{{ Document Name }}
-
-##### METHOD: GET
-
-##### URL Params
-
-##### Example Call: http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/Groups.gsoc/test-document 
-
-
-## Viewing Documents
-
-##### Request URL :  http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/groups.{{group.name}}/{{document.name}}
-
-(OR)
-
-##### Request URL : http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/{{user.name}}/{{document.name}}
-
-##### METHOD: GET
-
-##### Response
-
-```
 {
     "request-method": "GET",
-    "request": "/home/",
-    "environment": {
-        "links": 0,
-        "documents": 20,
-        "name": "root-room",
-        "oid": 111,
-        "path": "",
-        "description": "The root room contains system documents.",
-        "class": "Room",
-        "icon": {
-            "name": "type_area.gif",
-            "oid": 179,
-            "title": "",
-            "size": 1256,
-            "path": "/images/doctypes/type_area.gif",
-            "mime_type": "image/gif",
-            "description": "",
-            "class": "Document"
-        }
-    },
-    "__version": [
-        "2013-07-09-1",
-        "20150223 08:04:47"
-    ],
-    "object": {
-        "links": 0,
-        "documents": 0,
-        "name": "home",
-        "oid": 41,
-        "path": "/home",
-        "description": "",
-        "class": "Room",
-        "icon": {
-            "name": "type_area.gif",
-            "oid": 179,
-            "title": "",
-            "size": 1256,
-            "path": "/images/doctypes/type_area.gif",
-            "mime_type": "image/gif",
-            "description": "",
-            "class": "Document"
-        }
-    },
     "me": {
-        "links": 0,
-        "fullname": "Janarthanan",
-        "documents": 0,
-        "vsession": "0",
-        "name": "dolftax",
-        "oid": 11771,
-        "id": "dolftax",
-        "path": "/home/dolftax",
-        "description": "Student",
-        "class": "User",
         "icon": {
-            "name": "user_unknown.jpg",
             "oid": 159,
-            "title": "",
             "size": 778,
             "path": "/images/doctypes/user_unknown.jpg",
-            "mime_type": "image/jpeg",
             "description": "",
+            "title": "",
+            "name": "user_unknown.jpg",
+            "mime_type": "image/jpeg",
             "class": "Document"
-        }
+        },
+        "documents": 0,
+        "oid": 88,
+        "vsession": "0",
+        "id": "guest",
+        "path": "/guest",
+        "fullname": "User 1",
+        "description": "Guest is the guest user.",
+        "name": "guest",
+        "links": 0,
+        "class": "User"
     },
     "inventory": [
         {
-            "path": "",
-            "oid": 8979,
-            "name": "todipratik's workarea",
             "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
+                "oid": 174,
+                "size": 1435,
+                "path": "/images/doctypes/type_generic.gif",
                 "description": "",
+                "title": "",
+                "name": "type_generic.gif",
+                "mime_type": "image/gif",
                 "class": "Document"
             },
-            "description": "todipratiks workroom",
-            "class": "Room"
-        },
-        {
-            "links": 0,
-            "documents": 4,
-            "name": "dolftax's workarea",
-            "oid": 11773,
-            "path": "",
-            "description": "dolftaxs workroom",
-            "class": "Room",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            }
-        },
-        {
-            "path": "",
-            "oid": 89,
-            "name": "guest's workarea",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            },
-            "description": "guests workroom",
-            "class": "Room"
-        },
-        {
-            "links": 0,
-            "documents": 3,
-            "name": "techgrind's workarea",
-            "oid": 971,
-            "path": "/home/techgrind",
-            "description": "",
-            "class": "Room",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            }
-        },
-        {
-            "links": 0,
-            "documents": 3,
-            "name": "gsoc's workarea",
-            "oid": 8989,
-            "path": "/home/Groups.gsoc",
-            "description": "",
-            "class": "Room",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            }
-        },
-        {
-            "links": 0,
-            "documents": 0,
-            "name": "sTeam's workarea",
-            "oid": 69,
-            "path": "/home/sTeam",
-            "description": "",
-            "class": "Room",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            }
-        },
-        {
-            "links": 0,
-            "documents": 3,
-            "name": "gsoc's workarea",
-            "oid": 8989,
-            "path": "/home/Groups.gsoc",
-            "description": "",
-            "class": "Room",
-            "icon": {
-                "name": "type_area.gif",
-                "oid": 179,
-                "title": "",
-                "size": 1256,
-                "path": "/images/doctypes/type_area.gif",
-                "mime_type": "image/gif",
-                "description": "",
-                "class": "Document"
-            }
+            "oid": 8995,
+            "size": 167,
+            "path": "/path/to/document/in/a/room",
+            "description": "this is a simple text file",
+            "title": "this is a simple text file",
+            "name": "hello-world",
+            "mime_type": "text/plain",
+            "class": "Document"
         }
     ],
-    "__date": "20150317 08:27:18"
+    "__date": "20150522 07:00:08",
+    "request": "/path/to/room",
+    "__version": [
+        "2013-07-09-1",
+        "20150507 08:28:06"
+    ],
+    "object": {
+        "icon": {
+            "oid": 179,
+            "size": 1256,
+            "path": "/images/doctypes/type_area.gif",
+            "description": "",
+            "title": "",
+            "name": "type_area.gif",
+            "mime_type": "image/gif",
+            "class": "Document"
+        },
+        "documents": 1,
+        "oid": 8989,
+        "path": "/path/to/room",
+        "description": "",
+        "name": "room name",
+        "links": 0,
+        "class": "Room"
+    }
 }
-```
+````
 
-.. is the result of http://dev-back1.techgrind.asia/scripts/rest.pike?request=/home/groups.gsoc/test-document
+## Access a Document in a room
 
-> Note: This assumes the user is already authenticated.
+- METHOD: GET
 
-== The following is a work in progress ==
+- URL Params: /path/to/document
+
+- Response:
+
+````
+{
+    "request-method": "GET",
+    "me": {
+        "icon": {
+            "oid": 159,
+            "size": 778,
+            "path": "/images/doctypes/user_unknown.jpg",
+            "description": "",
+            "title": "",
+            "name": "user_unknown.jpg",
+            "mime_type": "image/jpeg",
+            "class": "Document"
+        },
+        "documents": 0,
+        "oid": 88,
+        "vsession": "0",
+        "id": "guest",
+        "path": "/guest",
+        "fullname": "User 1",
+        "description": "Guest is the guest user.",
+        "name": "guest",
+        "links": 0,
+        "class": "User"
+    },
+    "__date": "20150522 08:58:03",
+    "request": "/path/to/document",
+    "environment": {
+        "icon": {
+            "oid": 179,
+            "size": 1256,
+            "path": "/images/doctypes/type_area.gif",
+            "description": "",
+            "title": "",
+            "name": "type_area.gif",
+            "mime_type": "image/gif",
+            "class": "Document"
+        },
+        "documents": 3,
+        "oid": 8989,
+        "path": "/path/to/room",
+        "description": "",
+        "name": "room name",
+        "links": 0,
+        "class": "Room"
+    },
+    "__version": [
+        "2013-07-09-1",
+        "20150507 08:28:06"
+    ],
+    "object": {
+        "icon": {
+            "oid": 174,
+            "size": 1435,
+            "path": "/images/doctypes/type_generic.gif",
+            "description": "",
+            "title": "",
+            "name": "type_generic.gif",
+            "mime_type": "image/gif",
+            "class": "Document"
+        },
+        "oid": 11198,
+        "content": "this is test file to become acquainted with the interface.",
+        "size": 58,
+        "path": "/path/to/document",
+        "description": "this is a test document",
+        "title": "this is a test document",
+        "name": "test-document",
+        "mime_type": "text/plain",
+        "class": "Document"
+    }
+}
+````
 
 ## Creating Room
 
