@@ -1,24 +1,24 @@
 These are the various ideas on the enhancement of tools in sTeam collaboration platform,
 
- * Implementing TLS with pike clients.
- * Make import-from-git script work.
- * fix export-to-git script.
+ * [***] Implementing TLS with pike clients.
+ * [***] Make import-from-git script work.
+ * [***] fix export-to-git script.
  * Packaging to simplify deployment of sTeam
  * creating groups; adding people to groups; requesting membership through commandline.
  * Error-free installation of sTeam. (atleast add solutions to the error messages)
 
 edit.pike:
  * Support for text editors(other than vim) for remote editing of database contents.
- * When doc is pike script, it is compiled it inside server. on saving, the compile status should be checked and On fail, error should be presented to user. 
- * if a document changes on the server, while it is loaded with edit.pike, then the user should be alerted.
+ * [*] When doc is pike script, it is compiled it inside server. on saving, the compile status should be checked and On fail, error should be presented to user. 
+ * [*] if a document changes on the server, while it is loaded with edit.pike, then the user should be alerted.
 
 improvements to the debug client:
- * Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
- * When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
+ * [**] Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
+ * [**] When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
 
 Make debug client more interactive.
-    * Commands to show: current location list objects list gates to other locations.
-    * Change location(enter a room,leave a room) and use objects.
+    * [*] Commands to show: current location list objects list gates to other locations.
+    * [*] Change location(enter a room,leave a room) and use objects.
     * send and receive chat messages
 
 Please feel free to add ideas on this list.
