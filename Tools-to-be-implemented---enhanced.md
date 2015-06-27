@@ -20,6 +20,7 @@ Make debug client more interactive.
  * [*] Commands to show: current location list objects list gates to other locations.
  * [*] Change location(enter a room,leave a room) and use objects.
  * send and receive chat messages
+ * a "login" command to allow re-login as a different user.
 
 Please feel free to add ideas on this list.
 
