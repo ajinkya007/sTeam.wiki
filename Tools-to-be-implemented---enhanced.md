@@ -17,9 +17,9 @@ improvements to the debug client:
  * [**] When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
 
 Make debug client more interactive.
-    * [*] Commands to show: current location list objects list gates to other locations.
-    * [*] Change location(enter a room,leave a room) and use objects.
-    * send and receive chat messages
+ * [*] Commands to show: current location list objects list gates to other locations.
+ * [*] Change location(enter a room,leave a room) and use objects.
+ * send and receive chat messages
 
 Please feel free to add ideas on this list.
 
