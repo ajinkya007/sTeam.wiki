@@ -1,8 +1,6 @@
 These are the various ideas on the enhancement of tools in sTeam collaboration platform,
 
  * [***] Implementing TLS with pike clients.
- * [***] Make import-from-git script work.
- * [***] fix export-to-git script.
  * Packaging to simplify deployment of sTeam
  * creating groups; adding people to groups; requesting membership through commandline.
  * Error-free installation of sTeam. (atleast add solutions to the error messages)
@@ -14,7 +12,6 @@ edit.pike:
 
 improvements to the debug client:
  * [**] Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
- * [**] When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
 
 Make debug client more interactive.
  * [*] Commands to show: current location list objects list gates to other locations.
@@ -26,4 +23,7 @@ Please feel free to add ideas on this list.
 
 Features completed :
 
-* Allow relative paths to be checked for editing a document. (example: Each and every group should be checked for the file name and edited, where it is found.)
+* [**] Allow relative paths to be checked for editing a document. (example: Each and every group should be checked for the file name and edited, where it is found.)
+* [***] fix export-to-git script.
+* [***] Make import-from-git script work.
+* [**] (debug.pike) When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
