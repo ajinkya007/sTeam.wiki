@@ -1,2 +1,3 @@
 - Integrate etherpad-lite
-- Generate docker image
+
+- Generate docker image - https://docs.docker.com/articles/baseimages/
