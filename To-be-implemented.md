@@ -1,0 +1,2 @@
+- Integrate etherpad-lite
+- Generate docker image
