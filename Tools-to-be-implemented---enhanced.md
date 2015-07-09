@@ -8,7 +8,6 @@ These are the various ideas on the enhancement of tools in sTeam collaboration p
 edit.pike:
  * Support for text editors(other than vim) for remote editing of database contents.
  * [*] When doc is pike script, it is compiled it inside server. on saving, the compile status should be checked and On fail, error should be presented to user. 
- * [*] if a document changes on the server, while it is loaded with edit.pike, then the user should be alerted.
 
 improvements to the debug client:
  * [**] Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
@@ -27,3 +26,4 @@ Features completed :
 * [***] fix export-to-git script.
 * [***] Make import-from-git script work.
 * [**] (debug.pike) When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
+* [*] if a document changes on the server, while it is loaded with edit.pike, then the user should be alerted.
