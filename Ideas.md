@@ -1,3 +1,4 @@
-- Integrate etherpad-lite
+- [X] Generate docker image
+  - https://registry.hub.docker.com/u/dolftax/steam/
 
-- Generate docker image - https://docs.docker.com/articles/baseimages/
+- [ ] Integrate etherpad-lite
