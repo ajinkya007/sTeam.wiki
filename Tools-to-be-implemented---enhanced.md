@@ -10,8 +10,6 @@ edit.pike:
  * [*] When doc is pike script, it is compiled it inside server. on saving, the compile status should be checked and On fail, error should be presented to user. 
 
 improvements to the debug client:
- * [**] Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants
-
 Make debug client more interactive.
  * [*] Commands to show: current location list objects list gates to other locations.
  * [*] Change location(enter a room,leave a room) and use objects.
@@ -27,3 +25,4 @@ Features completed :
 * [***] Make import-from-git script work.
 * [**] (debug.pike) When sTeam closes, commandline hangs. This behaviour should be prevented and user should be automatically reconnected.
 * [*] if a document changes on the server, while it is loaded with edit.pike, then the user should be alerted.
+* [**] Tab completion with debug supporting: Remote sTeam objects Object attributes sTeam constants [ Some more functions can be added for tab completion like get_module("").
