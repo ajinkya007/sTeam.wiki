@@ -1,6 +1,6 @@
 # Docker
 ```
-docker pull dolftax/steam
+docker pull dolftax/steam:v1
 docker run -d dolftax/steam /usr/local/lib/steam
 ```
 
