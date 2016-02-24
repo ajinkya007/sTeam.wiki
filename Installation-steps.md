@@ -143,20 +143,19 @@ Open a new terminal window in the folder where you downloaded the web-2_2_17.spm
 
  ###or you can follow this after starting the server.
 
-- Make sure the server actually is running.(and hasn't exited already)
+1.Make sure the server actually is running.(and hasn't exited already)
 
-- Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
+2.Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
 
-1.Go to https://localhost (Notice the s)you will get a prompt message asking for user and password.
+3.Go to https://localhost (Notice the s)you will get a prompt message asking for user and password.
+Login at `https://localhost/` (username "root", password "steam")
 
-2. Enter user: “root” , password: “steam”.
+4.Enter user: “root” , password: “steam”.
 You will get a security exception message, for eg. in firefox :
 
-3.Add exception, and you will be directed to https://localhost/platform
+5.Add exception, and you will be directed to https://localhost/platform
 
-4.Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
-
-5.Login at `https://localhost/` (username "root", password "steam")
+6.Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
 
 
 - Optional: Set up your system to start sTeam automatically
@@ -170,9 +169,9 @@ chkconfig steam on
 
 Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. Pike itself has xml support for your development needs. `libxml` is only needed for `libxslt`.
 
-### Debugging
+# Debugging and Error Resolution
 
-> Important: /var/log/steam has log files that can be used to troubleshoot.
+> ##Important: /var/log/steam has log files that can be used to troubleshoot.
 
 - If the build script gave `dereferencing pointer to incomplete type. Error on three lines in xslt.c. 411, 412 and 417`. This is because of the mismatch between the versions of `libxml2` installed in the machine and expected by the build script. Its expecting version 2.8.x and what I had was 2.9.1. Its possible to install an older version of `libxml2`, but quick (and dirty) solution would be patching the the lines 411, 412, 417 by changing, 
 `xmlBuf->conv->content` to `xmlBufContent(xmlBuf->conv)`
