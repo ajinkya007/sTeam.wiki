@@ -14,15 +14,16 @@ docker run -d dolftax/steam /usr/local/lib/steam
 - Pike v7.8.866
   http://pike.lysator.liu.se/download/pub/pike/all/7.8.866/
 
-###Install them the following order:
+###Install them in the following order:
 1. Libxml2
 2. Libxslt 
 3. Pike 
 
-#Installation steps
+##Installation steps
 
 ## Libxml2
 ---
+
 ./configure --prefix=/usr --disable-static --with-history &&
 make
 make install
