@@ -141,22 +141,23 @@ Open a new terminal window in the folder where you downloaded the web-2_2_17.spm
 ```
 - Login at `https://localhost/` (username "root", password "steam")
 
- ###or you can follow this
+ ###or you can follow this after starting the server.
 
 - Make sure the server actually is running.(and hasn't exited already)
 
 - Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
 
-- Go to https://localhost (Notice the s) and irrespective of browser(I tried on 5 browsers), you will get a prompt message asking for user and password.
+1.Go to https://localhost (Notice the s)you will get a prompt message asking for user and password.
 
-- Enter user: “root” , password: “steam”.
+2. Enter user: “root” , password: “steam”.
 You will get a security exception message, for eg. in firefox :
 
-- Add exception, and you will be directed to https://localhost/platform
+3.Add exception, and you will be directed to https://localhost/platform
 
-- Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
+4.Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
 
-- Login at `https://localhost/` (username "root", password "steam")
+5.Login at `https://localhost/` (username "root", password "steam")
+
 
 - Optional: Set up your system to start sTeam automatically
 
@@ -167,7 +168,7 @@ chkconfig steam on
 
 .. at this point you should have a running server.
 
-Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. in future versions I intend to remove the libxml/libxslt support. Pike itself has xml support for your development needs. `libxml` is only needed for `libxslt`, and I want to remove the latter.
+Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. Pike itself has xml support for your development needs. `libxml` is only needed for `libxslt`.
 
 ### Debugging
 
