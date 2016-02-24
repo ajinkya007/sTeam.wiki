@@ -5,6 +5,11 @@ docker run -d dolftax/steam /usr/local/lib/steam
 ```
 
 # Manual
+
+##Required Dependencies
+
+
+
 ## Pike - Installation
 
 - Install required dependencies
