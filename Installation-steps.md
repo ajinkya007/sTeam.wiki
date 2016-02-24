@@ -135,10 +135,28 @@ cd /usr/local/lib/steam/
 
 - Install the webinterface with the spm tool
 
+Open a new terminal window in the folder where you downloaded the web-2_2_17.spm file. Then run the following command:-
 ```
 /usr/local/lib/steam/bin/spm -i web-2_2_17.spm
 ```
+- Login at `https://localhost/` (username "root", password "steam")
 
+ or you can follow this
+```
+
+- Make sure the server actually is running.(and hasn't exited already)
+
+- Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
+
+- Go to https://localhost (Notice the s) and irrespective of browser(I tried on 5 browsers), you will get a prompt message asking for user and password.
+
+- Enter user: “root” , password: “steam”.
+You will get a security exception message, for eg. in firefox :
+
+- Add exception, and you will be directed to https://localhost/platform
+
+- Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
+```
 - Login at `https://localhost/` (username "root", password "steam")
 
 - Optional: Set up your system to start sTeam automatically
