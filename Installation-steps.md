@@ -23,10 +23,10 @@ docker run -d dolftax/steam /usr/local/lib/steam
 
 ## Libxml2
 ---
-
 ./configure --prefix=/usr --disable-static --with-history &&
 make
 make install
+
 ---
 
 ## Libxslt
