@@ -22,6 +22,8 @@ docker run -d dolftax/steam /usr/local/lib/steam
 ##Installation steps
 
 ## Libxml2
+>Note: Execute the commands below with root permissions.
+
 ```
 ./configure --prefix=/usr --disable-static --with-history &&
 make
@@ -200,7 +202,7 @@ Ref: https://docs.google.com/document/d/1S8CXouW34GRd4pPGzlg3KS5kJJ6eQ9bceretg6w
 
 # Common General Errors
 
-### Missing Lexer: You get this error when you try building sTeam.
+## Missing Lexer: You get this error when you try building sTeam.
 
 Solution: Do
 `apt-get install flex`
@@ -208,7 +210,9 @@ or
 `yum install flex`
 (Depending on your distro)
 
-##### Server Exited with 10 while starting the server:
+## Server Errors
+
+### Exited with 10 while starting the server:
 
 This error indicates that there is a problem with the database. While this could be due to many reasons, the most common reason is plainly due to not completing the sTeam installation properly.
 
@@ -221,11 +225,11 @@ mysql>show databases;
 
 If steam is present, then try dropping steam and try installation again in source.
  
-##### Failed to connect to Database ( while installation):
+### Failed to connect to Database ( while installation):
 
 This error is usually the reason for General error 2. Not many notice this, cause it is followed by “Installation finished successfully...”. The main reason for this is because the mysql daemon hasn't been started properly.
 
-Mysqld is started in different ways in different operating systems.
+Mysql is started in different ways in different operating systems.
 In Ubuntu, the file to start the daemon is called mysql not mysqld. So do,
 
 `/etc/init.d/mysql start`
@@ -235,39 +239,39 @@ In CentOS7, you have to make use of systemctl to start. Mysqld has been shifted 
 
 You must get an OK back, or else there is something wrong with the mysql installation. (Just in case, do a stop before a start)
 
-##### Connection to sTeam server failed (Error while installing web Interface) :
+## Connection to sTeam server failed (Error while installing web Interface) :
 
 - Make sure the server actually is running.(and hasn't exited already)
-
 - Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
-
 - Go to https://localhost (Notice the s) and irrespective of browser(I tried on 5 browsers), you will get a prompt message asking for user and password.
-
-- Enter user: “root” , password: “steam”.
-You will get a security exception message, for eg. in firefox :
-
 - Add exception, and you will be directed to https://localhost/platform
-
 - Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
 
-#### UBUNTU 12.04 – 14.04 :
+## Server Returned status -1 and exited.
+
+- Make sure you have installed all the dependencies accurately. Remove all the dependencies and try reinstalling them and follow the procedure again. _1 return stands for the error caused due to a signal sent by the application. Can check the loader.pike file for more detail information on it.
+![Server -1 Error](https://drive.google.com/open?id=0B8hDE0EiKRG8NHZoVkdTT04zZmc)
+
+## Security error in modern browsers
+
+- Secure Connection Failed
+- An error occurred during a connection to localhost. The server certificate included a public key that was too weak. (Error code: ssl_error_weak_server_cert_key) .
+- Firefox v34+ doesn't allow the use of a weak public key. Can try the following to make it work in Firefox 34+.
+```
+Go to the about:config of firefox.
+Add to the security.tls.insecure_fallback_hosts value to the https://localhost
+```
+- Preferably use Firefox v34 and below. 
+Or
+- Use Chromium 
+
+
+### UBUNTU 12.04 – 16.04 :
 
 The installation instructions given on Society Server are for CentOS6. Hence make appropriate changes for Ubuntu.
 
 - Replace every step which has “yum” with “apt-get”
 - Replace every centOS package with  its respective Ubuntu version
-For eg, instead of:
-
-```
-yum install mysql-server mysql-devel bzip2-devel libjpeg-devel libpng-devel zlib-devel pcre-devel freetype-devel gmp-devel make nettle-devel
-```
-
-do
-
-```
-apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
-```
-
 As a thumb rule, when you cannot find a package you need, do
 
 ```
@@ -276,9 +280,9 @@ apt-cache search <package-name>
 
 (This will return a list of similar packages with description)
 
-##### Errors while ./build:
+## Errors while ./build:
 
-###### Failed to find libxslt library:
+#### Failed to find libxslt library:
 
 This is a common error, if you have followed the installation steps exactly. This is happening because the ./configure file is not able to find the libxslt.so files. The files in most probability will be present in /usr/lib/i386-linux-gnu or /usr/lib/x86_64-linux-gnu.
 
@@ -290,16 +294,15 @@ for a in /opt/local/lib64 /opt/local/lib /sw/lib64 /sw/lib /usr/lib64 /usr/lib /
 
 > Note: Both these Solutions require root.
 
-#### CentOS 6.6:
+## CentOS 6.6:
 
-Since the installation guideline was meant for CentOS 6, fewer errors arise.
 You don't need to make changes from
 
 `xmlBuf->conv->content` to `xmlBufContent(xmlBuf->conv)`
 
 since centOS6 hasn't yet come up with the latest version of libxml2.
 
-#### CentOS 7:
+### CentOS 7:
 
 Icon Module Error in error.log file: Although, this could happen in any OS, I noticed it only in Centos7.
 
