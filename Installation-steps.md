@@ -181,6 +181,7 @@ pskill -r steam
 # Debugging and Error Resolution
 
 > ##Important: /var/log/steam has log files that can be used to troubleshoot.
+
 - If you use libxml2-2.9.x, you might come across the error of ' error: ‘struct svalue’ has no member named ‘type'.
 Uninstall the libxml2 version and install the one mentioned above. 
 - If the build script gave `dereferencing pointer to incomplete type'. Error on three lines in xslt.c. 411, 412 and 417`. This is because of the mismatch between the versions of `libxml2` installed in the machine and expected by the build script. Its expecting version 2.8.x and what I had was 2.9.1. Its possible to install an older version of `libxml2`, but quick (and dirty) solution would be patching the the lines 411, 412, 417 by changing, 
