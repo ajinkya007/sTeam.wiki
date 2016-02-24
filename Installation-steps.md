@@ -170,7 +170,7 @@ chkconfig steam on
 >Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. Pike itself has xml support for your development needs. `libxml` is only needed for `libxslt`.
 
 - Closing the server
-> Don't close the server directly with Ctrl+C.
+>Note: Don't close the server directly with Ctrl+C.
 Follow the steps below.
 ```
 pskill -r steam
