@@ -316,6 +316,6 @@ since centOS6 hasn't yet come up with the latest version of libxml2.
 
 ## CentOS 7:
 
-Icon Module Error in error.log file: Although, this could happen in any OS, I noticed it only in Centos7.
+Icon Module Error in error.log file: Although, this could happen in any OS, noticed mostly in Centos7.
 
 Solution: These type of errors only occur when the DB hasn’t been restarted every time you get an error while starting the server. Hence, it would be better to restart before every trial. See the common error instructions above for that.
