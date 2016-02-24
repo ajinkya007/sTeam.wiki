@@ -108,15 +108,8 @@ git checkout steam-2.9-source
 wget -c http://web.archive.org/web/http://steamware.open-steam.org/Webinterface/download/web-2_2_17.spm
 ```
 
-Note: The repo version does not work!
 
 - Patch line 101 in server/libraries/Test.pmod to `object first_test = TestCard( obj, obj->test, 0, 0);`
-
-- Install the dependencies
-
-```
-yum install libxml2-devel libxslt-devel automake flex
-```
 
 -  Start mysql daemon (mysqld) 
 
