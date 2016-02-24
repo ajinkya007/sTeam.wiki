@@ -195,6 +195,7 @@ sTeam will start and you can see it running at http://localhost/
 Here is a list of few common errors most of us in the mailing list faced when trying to get the sTeam Server up and running:
 
 Ref: http://groups.google.com/forum/#!msg/fossasia/3PkhAThE1lI/_depnAIYA5YJ
+
 Ref: https://docs.google.com/document/d/1S8CXouW34GRd4pPGzlg3KS5kJJ6eQ9bceretg6wYU3w/edit
 
 # Common General Errors
