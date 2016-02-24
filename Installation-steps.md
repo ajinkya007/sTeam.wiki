@@ -239,7 +239,7 @@ In CentOS7, you have to make use of systemctl to start. Mysqld has been shifted 
 
 You must get an OK back, or else there is something wrong with the mysql installation. (Just in case, do a stop before a start)
 
-## Connection to sTeam server failed (Error while installing web Interface) :
+### Connection to sTeam server failed (Error while installing web Interface) :
 
 - Make sure the server actually is running.(and hasn't exited already)
 - Go to http://localhost and make sure you are getting a “Welcome to sTeam” message on your browser.
@@ -247,11 +247,11 @@ You must get an OK back, or else there is something wrong with the mysql install
 - Add exception, and you will be directed to https://localhost/platform
 - Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
 
-## Server Returned status -1 and exited.
+### Server Returned status -1 and exited.
 
 - Make sure you have installed all the dependencies accurately. Remove all the dependencies and try reinstalling them and follow the procedure again. _1 return stands for the error caused due to a signal sent by the application. Can check the loader.pike file for more detail information on it.
 
-## Security error in modern browsers
+### Security error in modern browsers
 
 - Secure Connection Failed
 - An error occurred during a connection to localhost. The server certificate included a public key that was too weak. (Error code: ssl_error_weak_server_cert_key) .
@@ -266,7 +266,7 @@ Or
 
 - Use Chromium 
 
-## Failed to load the localhost data after starting the server
+### Failed to load the localhost data after starting the server
 
 - This can happen after running the server again after closing the earlier instance of the server abruptly. The ports are not allocated which results in the data not being loaded in the webpage.
 - Check the error.log and search for ports associated with the different protocols like FTP, COAL, HTTP, SMPT etc.
