@@ -177,7 +177,7 @@ chkconfig steam on
 
 Follow the steps below.
 ```
-pskill -r steam
+killall -r steam
 ```
 
 # Debugging and Error Resolution
@@ -272,7 +272,7 @@ Or
 - Check the error.log and search for ports associated with the different protocols like FTP, COAL, HTTP, SMPT etc.
 Quick fix is to close the server using
 ```
-pskill -r steam
+killall -r steam
 ```
 - Start the server again.
 
