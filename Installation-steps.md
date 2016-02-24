@@ -141,8 +141,7 @@ Open a new terminal window in the folder where you downloaded the web-2_2_17.spm
 ```
 - Login at `https://localhost/` (username "root", password "steam")
 
- or you can follow this
-```
+ ###or you can follow this
 
 - Make sure the server actually is running.(and hasn't exited already)
 
@@ -156,7 +155,7 @@ You will get a security exception message, for eg. in firefox :
 - Add exception, and you will be directed to https://localhost/platform
 
 - Simply upload the spm file and install. This should result in successful installation. On refresh, you should get
-```
+
 - Login at `https://localhost/` (username "root", password "steam")
 
 - Optional: Set up your system to start sTeam automatically
