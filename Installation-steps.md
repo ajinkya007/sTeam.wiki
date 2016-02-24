@@ -65,7 +65,7 @@ yum install mysql-server mysql-devel bzip2-devel libjpeg-devel  libpng-devel zli
 ```
 
 > Note: In Centos 7 install `mariadb-server` instead
->MariaDB is a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL
+MariaDB is a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL
 
 ```
 apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
