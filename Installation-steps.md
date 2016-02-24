@@ -250,7 +250,6 @@ You must get an OK back, or else there is something wrong with the mysql install
 ## Server Returned status -1 and exited.
 
 - Make sure you have installed all the dependencies accurately. Remove all the dependencies and try reinstalling them and follow the procedure again. _1 return stands for the error caused due to a signal sent by the application. Can check the loader.pike file for more detail information on it.
-![Server -1 Error](https://drive.google.com/open?id=0B8hDE0EiKRG8NHZoVkdTT04zZmc)
 
 ## Security error in modern browsers
 
@@ -262,11 +261,38 @@ Go to the about:config of firefox.
 Add to the security.tls.insecure_fallback_hosts value to the https://localhost
 ```
 - Preferably use Firefox v34 and below. 
+
 Or
+
 - Use Chromium 
 
+## Failed to load the localhost data after starting the server
 
-### UBUNTU 12.04 – 16.04 :
+- This can happen after running the server again after closing the earlier instance of the server abruptly. The ports are not allocated which results in the data not being loaded in the webpage.
+- Check the error.log and search for ports associated with the different protocols like FTP, COAL, HTTP, SMPT etc.
+Quick fix is to close the server using
+```
+pskill -r steam
+```
+- Start the server again.
+
+## Errors while ./build:
+
+### Failed to find libxslt library:
+
+This is a common error, if you have followed the installation steps exactly. This is happening because the ./configure file is not able to find the libxslt.so files. The files in most probability will be present in /usr/lib/i386-linux-gnu or /usr/lib/x86_64-linux-gnu.
+
+Solution: Find the file and go to line 4916 in ./configure file , and append the location to the file.
+
+Eg: If file was found in /usr/lib/i386-linux-gnu, do
+
+for a in /opt/local/lib64 /opt/local/lib /sw/lib64 /sw/lib /usr/lib64 /usr/lib /usr/local/lib64 /usr/local/lib /opt/lib64 /opt/lib /lib64 /lib /opt/sfw/lib64 /opt/sfw/lib /usr/sfw/lib64 /usr/sfw/lib /usr/lib/i386-linux-gnu ; do
+
+> Note: Both these Solutions require root.
+
+# Distro Specific Instructions
+
+## UBUNTU 12.04 – 16.04 :
 
 The installation instructions given on Society Server are for CentOS6. Hence make appropriate changes for Ubuntu.
 
@@ -280,20 +306,6 @@ apt-cache search <package-name>
 
 (This will return a list of similar packages with description)
 
-## Errors while ./build:
-
-#### Failed to find libxslt library:
-
-This is a common error, if you have followed the installation steps exactly. This is happening because the ./configure file is not able to find the libxslt.so files. The files in most probability will be present in /usr/lib/i386-linux-gnu or /usr/lib/x86_64-linux-gnu.
-
-Solution: Find the file and go to line 4916 in ./configure file , and append the location to the file.
-
-Eg: If file was found in /usr/lib/i386-linux-gnu, do
-
-for a in /opt/local/lib64 /opt/local/lib /sw/lib64 /sw/lib /usr/lib64 /usr/lib /usr/local/lib64 /usr/local/lib /opt/lib64 /opt/lib /lib64 /lib /opt/sfw/lib64 /opt/sfw/lib /usr/sfw/lib64 /usr/sfw/lib /usr/lib/i386-linux-gnu ; do
-
-> Note: Both these Solutions require root.
-
 ## CentOS 6.6:
 
 You don't need to make changes from
@@ -302,7 +314,7 @@ You don't need to make changes from
 
 since centOS6 hasn't yet come up with the latest version of libxml2.
 
-### CentOS 7:
+## CentOS 7:
 
 Icon Module Error in error.log file: Although, this could happen in any OS, I noticed it only in Centos7.
 
