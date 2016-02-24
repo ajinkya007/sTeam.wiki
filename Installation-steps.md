@@ -24,7 +24,9 @@ docker run -d dolftax/steam /usr/local/lib/steam
 ## Libxml2
 ---
 ./configure --prefix=/usr --disable-static --with-history &&
+
 make
+
 make install
 
 ---
@@ -32,7 +34,9 @@ make install
 ## Libxslt
 ---
 ./configure --prefix=/usr --disable-static &&
+
 make 
+
 make install
 ---
 
