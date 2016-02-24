@@ -9,14 +9,31 @@ docker run -d dolftax/steam /usr/local/lib/steam
 ##Required Dependencies
 - libxml2-2.8.0
   http://xmlsoft.org/sources/
-
--libxslt-1.1.28
+- libxslt-1.1.28
   http://xmlsoft.org/sources/
 - Pike v7.8.866
   http://pike.lysator.liu.se/download/pub/pike/all/7.8.866/
 
+###Install them the following order:
+1. Libxml2
+2. Libxslt 
+3. Pike 
 
+#Installation steps
 
+## Libxml2
+---
+./configure --prefix=/usr --disable-static --with-history &&
+make
+make install
+---
+
+## Libxslt
+---
+./configure --prefix=/usr --disable-static &&
+make 
+make install
+---
 
 ## Pike - Installation
 
