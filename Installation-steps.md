@@ -89,6 +89,13 @@ make
 make install
 ```
 
+##Install the dependencies
+
+```
+yum install libxml2-devel libxslt-devel automake flex
+```
+
+
 ## sTeam - Installation
 
 - Get steam 2.9 from git repo
