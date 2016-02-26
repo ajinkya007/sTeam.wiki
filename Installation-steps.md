@@ -6,37 +6,6 @@ docker run -d dolftax/steam /usr/local/lib/steam
 
 # Manual
 
-##Required Dependencies
-- libxml2-2.8.0
-  http://xmlsoft.org/sources/
-- libxslt-1.1.28
-  http://xmlsoft.org/sources/
-- Pike v7.8.866
-  http://pike.lysator.liu.se/download/pub/pike/all/7.8.866/
-
-###Install them in the following order:
-1. Libxml2
-2. Libxslt 
-3. Pike 
-
-##Installation steps
-
-## Libxml2
->Note: Execute the commands below with root permissions.
-
-```
-./configure --prefix=/usr --disable-static --with-history &&
-make
-make install
-```
-
-## Libxslt
-```
-./configure --prefix=/usr --disable-static &&
-make 
-make install
-```
-
 ## Pike - Installation
 
 - Install required dependencies
@@ -73,16 +42,15 @@ yum install mysql-server mysql-devel bzip2-devel libjpeg-devel  libpng-devel zli
 apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
 ```
 
-
-- Get the pike source from http://pike.lysator.liu.se
+_**Get the Pike v7.8.866 source from**_  https://launchpad.net/ubuntu/+archive/primary/+files/pike7.8_7.8.866.orig.tar.gz
 - Unpack the source
 
 ```
-tar -xzvf Pike-vx.x.xxx.gz
-cd Pike-vx.x.xxx
+tar -xzvf pike7.8_7.8.866.orig.tar.gz 
+cd Pike-v7.8.866
 ```
 
-And then run,
+- And then run,
 
 ```
 make
@@ -91,8 +59,14 @@ make install
 
 ##Install the dependencies
 
+- For CentOS
 ```
 yum install libxml2-devel libxslt-devel automake flex
+```
+
+- For Ubuntu
+```
+apt-get install libxml2-dev libxslt1-dev automake flex
 ```
 
 
@@ -110,23 +84,18 @@ git clone http://github.com/ekita/sTeam.git
 cd sTeam
 git checkout steam-2.9-source
 ```
-
-- Get the web interface
-
-```
-wget -c http://web.archive.org/web/http://steamware.open-steam.org/Webinterface/download/web-2_2_17.spm
-```
-
-
-- Patch line 101 in server/libraries/Test.pmod to `object first_test = TestCard( obj, obj->test, 0, 0);`
-
 -  Start mysql daemon (mysqld) 
 
+For CentOS
+```
+/etc/init.d/mysqld start
+```
+> Note: Centos 7: `systemctl enable mariadb && systemctl start mariadb`
+
+For Ubuntu
 ```
 /etc/init.d/mysql start
 ```
-
-> Note: Centos 7: `systemctl enable mariadb && systemctl start mariadb`
 
 And then run,
 
@@ -135,11 +104,30 @@ And then run,
 ./install
 ```
 
+If the build script gave `dereferencing pointer to incomplete type'. Error on three lines in xslt.c. 411, 412 and 417`. This is because of the mismatch between the versions of `libxml2` installed in the machine and expected by the build script. Its expecting version 2.8.x and what I had was 2.9.1. Its possible to install an older version of `libxml2`, but quick (and dirty) solution would be patching the the lines 411, 412, 417 by changing, 
+`xmlBuf->conv->content` to `xmlBufContent(xmlBuf->conv)`.
+
+
 - Start the server
 
 ```
 cd /usr/local/lib/steam/
-./start
+```
+- patch line 101 in server/libraries/Test.pmod 
+- line should be "object first_test = TestCard( obj, obj->test, 0, 0);"
+
+```
+sudo ./start
+```
+
+ .. at this point you should have a running server
+- Login at `https://localhost/` (username "root", password "steam")
+
+
+### Get the web interface
+
+```
+wget -c http://web.archive.org/web/http://steamware.open-steam.org/Webinterface/download/web-2_2_17.spm
 ```
 
 - Install the webinterface with the spm tool
