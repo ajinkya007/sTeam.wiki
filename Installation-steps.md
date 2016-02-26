@@ -164,7 +164,7 @@ chkconfig steam on
 
 .. at this point you should have a running server.
 
->Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. Pike itself has xml support for your development needs. `libxml` is only needed for `libxslt`.
+>Note: For other linux distributions you may need to adapt the package names, and you may also run into versioning issues with regards to `libxml` and `libxslt`. In future versions I intend to remove the libxml/libxslt support. Pike itself already has xml support for your development needs. `libxml` is only needed for `libxslt`, and I want to remove the latter.
 
 - Closing the server
 
