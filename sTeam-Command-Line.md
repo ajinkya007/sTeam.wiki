@@ -1,41 +1,42 @@
 #FAQ
 - Why do we need command line for sTeam?
 
-    to access the server while it is running, inspect the data it has stored and make adhoc changes.
+  to access the server while it is running, inspect the data it has stored and make adhoc changes.
 
 - What utilities does sTeam command line provide to the user?
 
-    it primarily provides proxy objects to the same objects in the server.
-    function calls on these objects are sent to the server and the result is sent back.
+  it primarily provides proxy objects to the same objects in the server.  
+  function calls on these objects are sent to the server and the result is sent back.
 
 - What dependencies do we need to execute the sTeam command line? 
 
-    the COAL protocol implementation which is part of the server code.
+  the COAL protocol implementation which is part of the server code.
 
-- How to access the sTeam command line?
+- How to access the sTeam command line?  
 
-    run ./debug.pike in the tools directory of the server installation.
+  run ./debug.pike in the tools directory of the server installation.
 
-- How to execute commands in the sTeam command line?
+- How to execute commands in the sTeam command line?  
 
-    start with getting an object:
-    me
-    OBJ("/home/steam")
-    GROUP("steam")
-    USER("root")
-    then call functions on that object.
+  start with getting an object:  
 
-- What are the different commands which can be executed on the command line? 
+        me;  
+        OBJ("/home/steam");  
+        GROUP("steam");  
+        USER("root");  
 
-    any function that the object supports.
-    check the source sTeam classes in /server/classes/
+  then call functions on that object.
 
-    in addition there are special function only available in the client, such as create(); which allow you to create new objects.
+- What are the different commands which can be executed on the command line?  
 
-- What errors can user face while running sTeam in command line mode? 
+  any function that the object supports.  
+  check the source sTeam classes in /server/classes/  
+  in addition there are special function only available in the client, such as create(); which allow you to create new objects.
 
-    if you run a function that takes to many server resources, the connection drops.
+- What errors can user face while running sTeam in command line mode?  
 
-- What new features can be implemented in sTeam command line? 
+  if you run a function that takes to many server resources, the connection drops.
 
-    see the ideas page.
+- What new features can be implemented in sTeam command line?  
+
+  see the ideas page.
