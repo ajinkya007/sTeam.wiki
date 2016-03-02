@@ -31,6 +31,9 @@ If an object is moved to a new environment the permissions of the new environmen
 ##PHPsTeam  
   The API is used to interact with the server in php.
   For web-applications the PHP/Java-Code is executed within a webserver (usually Apache).
+  https://github.com/open-steam/phpsteam
+  (Feel free to explore and contribute.)
+
 
 ##JavaSteam
   The API "JavaSteam" can be used to interact with a sTeam server using Java.
