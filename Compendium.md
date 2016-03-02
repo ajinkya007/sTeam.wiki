@@ -1,8 +1,8 @@
 #What is sTeam?
 
 sTeam (structuring information in a team) is an open-source environment for the structuring and maintenance of virtual knowledge spaces. It provides a wealth of different mechanisms to support communicative and cooperative learning and work processes. 
-![sTeam ](http://ajinkya007.in/wp-content/uploads/2016/03/arealstruktur.png)
-
+![sTeam](https://github.com/societyserver/sTeam/blob/master/Images/arealstruktur.png)
+   
    Virtual knowledge spaces combine synchronous and asynchronous forms of collaboration with the administration of hypermedia documents. Students and teachers meet in virtual knowledge areas, where they share and modify arrange, annotate and link documents through mutual views. This form of open, collaborative interaction with materials is supported by suitable methods of access permissions and user group management.
 
 The main focus of sTeam is on techniques for distributed knowledge management and establishing of an arena for internet-based methods of cooperation. The concept of self-administration enables the creation of individual knowledge structures for single users as well as for user groups and the development of virtual communities. Mechanisms for social awareness, synchronous whiteboards and cooperative construction of knowledge also form the focus of our research.
@@ -30,8 +30,8 @@ If an object is moved to a new environment the permissions of the new environmen
 
 ##PHPsTeam  
   The API is used to interact with the server in php.
-  For web-applications the PHP/Java-Code is executed within a webserver (usually Apache).
-  https://github.com/open-steam/phpsteam
+  For web-applications the PHP/Java-Code is executed within a webserver (usually Apache).  
+  https://github.com/open-steam/phpsteam  
   (Feel free to explore and contribute.)
 
 
