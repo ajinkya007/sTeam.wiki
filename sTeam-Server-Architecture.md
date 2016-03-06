@@ -22,3 +22,14 @@ Technically, rooms compose a context for users and objects. This is used by even
 - If an object is moved to a new environment the permissions of the new environment (room) apply also for the moved object. At the same time, the permissions from the last environment do no longer apply for this object. In both environments the local permissions (bound directly to the moving object) apply.
 
 
+
+##PHPsTeam  
+  The API is used to interact with the server in php.
+  For web-applications the PHP/Java-Code is executed within a webserver (usually Apache).  
+  https://github.com/open-steam/phpsteam  
+  (Feel free to explore and contribute.)
+
+
+##JavaSteam
+  The API "JavaSteam" can be used to interact with a sTeam server using Java.
+  To communicate with the Server the API uses the COAL Protocol. 
