@@ -32,7 +32,7 @@ Steam needs a new linux kernel (2.6 and above).
 
 ###Where has been sTeam implemented before ?
 
-##Where is sTeam installed?
+###Where is sTeam installed?
 In Linux the important pathes are as follows:
 
 `/tmp`  - temporary files
