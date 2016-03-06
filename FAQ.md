@@ -16,7 +16,7 @@ Steam needs a new linux kernel (2.6 and above).
  There are currently steam servers with quite a lot of active users (a few thousand). The number of concurrent users is unknown and can't really be determined. It depends on the usage of the steam server, which serves as a collaborative backend for different applications. For example, there is the whiteboard, which could produce quite a lof of traffic and high load on the server (a lof of people in the same room at the same time could slow down the server).
 
 ###How to get sTeam?
-   Currently we are working on creating a simplified package to deploy sTeam. But it can be installed by following the steps mentioned in https://github.com/societyserver/sTeam/wiki/Installation-steps .
+   Currently we are working on creating a simplified package to deploy sTeam. But it can be installed by following the steps mentioned in [Installation Steps](https://github.com/societyserver/sTeam/wiki/Installation-steps) .
 
 ###Is sTeam distro specific?  
   sTeam supports disto's like CentOs 6+ and Ubuntu 12+.
@@ -36,14 +36,26 @@ Steam needs a new linux kernel (2.6 and above).
   sTeam is written in Pike, a programming language similar to Java and python. Pike is not hard to learn so you will have no trouble writing Pike code within a few days. sTeam runs only on Linux and to work on this project you need to be familiar with GNU/Linux and the Linux commandline. you should also be familiar with git and vim or emacs
 
 ###How to access the sTeam server?
-  Follow the instructions mentioned in the Installation guide. After finishing the installation go to http://localhost to access the server.
+  Follow the instructions mentioned in the Installation guide. After finishing the installation go to `http://localhost` to access the server.
 
 ###How to access the sTeam commandline?  
-  Follow the instructions on https://github.com/societyserver/sTeam/wiki/sTeam-Command-Line.
+  Follow the instructions on [sTeam Command Line](https://github.com/societyserver/sTeam/wiki/sTeam-Command-Line).
+
+###What is the sTeam web-interface?
+The webinterface (often called "Admin-Interface" or "classic blue") offers a lot of functionality to the user. Nearly all Features offered by the open sTeam server are accessible using the webinterface. You can see a screenshot of it's working here : [Web Interface Screenshot](https://web.archive.org/web/20070302102856/http://steamware.open-steam.org/Webinterface/screenshots/screenshot_webinterface_content.jpg)
+
+Some of the features are:
+- Create and manage users and groups
+- Communicate with others (using chat, email or messages. please note that it is possible to send an email to a user or a whole group sending to groupname@servername.de)
+- Working together, e.g. exchange documents, use wikis and forums
+- Use your private area to structure your own knowledge
+- Give documents to others or allow them to read yours
+- Publish documents or a whole website
+- Neverthless you are able to use other clients than a browser to access the documents you managed using the webinterface, e.g. FTP, medi@rena, WebDAV, IRC and many more
 
 ###What are the most common errors you can face during installation and how to resolve those?
-  See the debugging and error section.  
-  https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution
+  See the [debugging and error section]  
+  (https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution)
    
 ###What is (ˢᵒᶜⁱᵉᵗʸserver)?
 (ˢᵒᶜⁱᵉᵗʸserver) which is built on sTeam is a platform for the collaborative building of websites.(ˢᵒᶜⁱᵉᵗʸserver) is not a webserver but also integrates with a number of other protocols. it features integration with communication services like email, chat and supports a programming API for rich client development. You can use (ˢᵒᶜⁱᵉᵗʸserver) to build your own sites or ask us to build them for you.
