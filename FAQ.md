@@ -53,6 +53,9 @@ Some of the features are:
 - Publish documents or a whole website
 - Neverthless you are able to use other clients than a browser to access the documents you managed using the webinterface, e.g. FTP, medi@rena, WebDAV, IRC and many more
 
+###How do I get the sTeam web-interface?
+ The [installation steps](https://github.com/societyserver/sTeam/wiki/Installation-steps) mentions the step to install the web-interface too.
+
 ###What are the most common errors you can face during installation and how to resolve those?
   See the [debugging and error section]  
   (https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution)
