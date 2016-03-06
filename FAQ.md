@@ -22,4 +22,15 @@
 
 ###Which programming language is used for sTeam and what are the prerequisites before one can start contributing to sTeam project?  
   sTeam is written in Pike, a programming language similar to Java and python. Pike is not hard to learn so you will have no trouble writing Pike code within a few days. sTeam runs only on Linux and to work on this project you need to be familiar with GNU/Linux and the Linux commandline. you should also be familiar with git and vim or emacs
+
+###How to access the sTeam server?
+  Follow the instructions mentioned in the Installation guide. After finishing the installation go to http://localhost to access the server.
+
+###How to access the sTeam commandline?  
+  Follow the instructions on https://github.com/societyserver/sTeam/wiki/sTeam-Command-Line.
+
+###What are the most common errors you can face during installation and how to resolve those?
+  See the debugging and error section.  
+  https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution
+   
  
