@@ -1,7 +1,13 @@
 #Frequently Asked Questions
 
 ###What is sTeam?  
-  sTeam (structuring information in a team) is an open-source environment for the structuring and maintenance of virtual knowledge spaces. It provides a wealth of different mechanisms to support communicative and cooperative learning and work processes. It is a project by the [University of Paderborn](http://www.hni.uni-paderborn.de/koi/) in Germany, lead by [Prof. Dr. rer. nat. Thorsten Hampel. (Obituary)](http://www.hni.uni-paderborn.de/koi/mitarbeiter/ehemalige/112491379002360/)
+  sTeam (structuring information in a team) is an open-source environment for the structuring and maintenance of virtual knowledge spaces. It provides a wealth of different mechanisms to support communicative and cooperative learning and work processes. 
+
+![sTeam](http://oi65.tinypic.com/2cmrgx0.jpg)
+
+The main focus of sTeam is on techniques for distributed knowledge management and establishing of an arena for internet-based methods of cooperation. The concept of self-administration enables the creation of individual knowledge structures for single users as well as for user groups and the development of virtual communities. Mechanisms for social awareness, synchronous whiteboards and cooperative construction of knowledge also form the focus of our research.
+
+sTeam has been developed at the [University of Paderborn](http://www.hni.uni-paderborn.de/koi/) in Germany, lead by [Prof. Dr. rer. nat. Thorsten Hampel. (Obituary)](http://www.hni.uni-paderborn.de/koi/mitarbeiter/ehemalige/112491379002360/)
 
 ###What are the requirements to run a steam server?
  The development of steam has started on solaris, but moved to linux and is now usually run on linux systems. Our recommendation is to run it on Debian (steam is also part of the distribution) or Redhat. It might still also work on solaris, but we have not tried it for a long time (feel free to participate and try it on solaris - we are curious about the results). Apart from that, we succeeded in running steam on macosx.
