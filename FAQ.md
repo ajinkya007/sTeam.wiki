@@ -3,7 +3,7 @@
 ###What is sTeam?  
   sTeam (structuring information in a team) is an open-source environment for the structuring and maintenance of virtual knowledge spaces. It provides a wealth of different mechanisms to support communicative and cooperative learning and work processes. 
 
-![sTeam](http://oi65.tinypic.com/2cmrgx0.jpg)
+![sTeam](images/arealstruktur.png)
 
 The main focus of sTeam is on techniques for distributed knowledge management and establishing of an arena for internet-based methods of cooperation. The concept of self-administration enables the creation of individual knowledge structures for single users as well as for user groups and the development of virtual communities. Mechanisms for social awareness, synchronous whiteboards and cooperative construction of knowledge also form the focus of our research.
 
