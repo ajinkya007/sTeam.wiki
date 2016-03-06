@@ -56,6 +56,9 @@ Some of the features are:
 ###How do I get the sTeam web-interface?
  The [installation steps](https://github.com/societyserver/sTeam/wiki/Installation-steps) mentions the step to install the web-interface too.
 
+###Where can I learn more about the sTeam server architecture?
+ Refer our wiki page for [sTeam server architecture](https://github.com/societyserver/sTeam/wiki/sTeam-Server-Architecture) 
+
 ###How to configure the sTeam server?
  A steam server can be configured through the web interface or using the steam config file. After installation only the config file is directly available to the admin. Especially, the database connection and some basic ports are defined in the steam config file.
 
