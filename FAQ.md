@@ -21,6 +21,18 @@ Steam needs a new linux kernel (2.6 and above).
 ###How many users does steam support?
  There are currently steam servers with quite a lot of active users (a few thousand). The number of concurrent users is unknown and can't really be determined. It depends on the usage of the steam server, which serves as a collaborative backend for different applications. For example, there is the whiteboard, which could produce quite a lof of traffic and high load on the server (a lof of people in the same room at the same time could slow down the server).
 
+###What are the projects related to sTeam developement?  
+####PHPsTeam  
+  The API is used to interact with the server in php.  
+  For web-applications the PHP/Java-Code is executed within a webserver (usually Apache).  
+  https://github.com/open-steam/phpsteam  
+  (Feel free to explore and contribute.)
+
+
+####JavaSteam
+  The API "JavaSteam" can be used to interact with a sTeam server using Java.  
+  To communicate with the Server the API uses the COAL Protocol. 
+
 ###How to get sTeam?
    Currently we are working on creating a simplified package to deploy sTeam. But it can be installed by following the steps mentioned in [Installation Steps](https://github.com/societyserver/sTeam/wiki/Installation-steps) .
 
@@ -41,19 +53,21 @@ Steam needs a new linux kernel (2.6 and above).
 ###Where is sTeam installed?
 In Linux the important pathes are as follows:
 
-`/tmp`  - temporary files
+`/tmp`  - temporary files.
 
-`/root`  - home directory of the root user
+`/root`  - home directory of the root user.
 
-`/var` - there will be stored some valuable data (like mysql uses /var/lib/mysql/steam  to store the servers database in)
+`/var` - there will be stored some valuable data (like mysql uses /var/lib/mysql/steam  to store the servers database in).
 
-`/etc` - contains important configuration data
+`/etc` - contains important configuration data.
 
-`/etc/init.d` - start scripts for the servers services (e.g. steam, mysql and much more..)
+`/etc/init.d` - start scripts for the servers services (e.g. steam, mysql and much more..).
 
-`/usr/local/lib/steam`  - the installation directory of the steam server
+`/usr/local/lib/steam`  - the installation directory of the steam server.
 
-`/var/lib/mysql/steam` - the steam database used by the mysql daemon
+`/var/lib/mysql/steam` - the steam database used by the mysql daemon.  
+
+`/usr/local/lib/steam/temp` - the steam execution directory to provide sandboxed environment.
 
 ###Which programming language is used for sTeam and what are the prerequisites before one can start contributing to sTeam project?  
   sTeam is written in Pike, a programming language similar to Java and python. Pike is not hard to learn so you will have no trouble writing Pike code within a few days. sTeam runs only on Linux and to work on this project you need to be familiar with GNU/Linux and the Linux commandline. you should also be familiar with git and vim or emacs
