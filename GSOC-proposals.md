@@ -1,20 +1,28 @@
-the best way to show your strength as a candidate for GSOC is by showing your initiative in figuring out what needs to be done. look at the issues already here, or find new issues. figure out what can be done with sTeam.
+#Tips  
+  * The best way to show your strength as a candidate for GSOC is by showing your initiative in figuring out what needs to be done. look at the issues already here, or find new issues. Figure out what can be done with sTeam.
 
-learn how to build and install sTeam
+  * Learn how to build and install sTeam.
+  
+  * Learn how the sTeam platform works. Get familiar with the code base. Ask on the IRC if you don't understand anything.
 
-ask yourself the question: what is sTeam good for?  
-think about projects and products that can be built with sTeam.  
-if you don't have any ideas, ask on irc.
+  * A candidate must be able to think and act on his own regarding how to tackle the issue faced.   
 
-describe them projects, and add them to the wiki.
+  * Ask yourself the question: what is sTeam good for?  
+  Think about projects and products that can be built with sTeam.  
+> If you don't have any ideas, ask on IRC - #steam-devel on Freenode.
 
-then figure out what would be helpful to work on these projects?  
-what kind of tools would you want to achieve that.
+  * Describe them projects, and add them to the wiki for [Project Idea's](https://github.com/societyserver/sTeam/wiki/Tools-to-be-implemented---enhanced).  
 
-those are the tools you should be building over the summer.
+  * Figure out what would be helpful to work on these projects?  
+  What kind of tools would you want to achieve that.
+  Those are the tools you should be building over the summer.
 
-all of these ideas can be shared.  add them to the idea list.
+  * All of these ideas can be shared. Add them to the idea's list.
 
-your proposal should not distinguish itself by having great ideas, but by having a good understanding of what it takes to build them.
+  * Your proposal should not distinguish itself by having great ideas, but by having a good understanding of what it takes to build them.
 
-i don't mind if all proposals talk about the same ideas (actually it would make it easier for me to compare). what i want to see is what goals are you setting for yourself, and how you will achieve them.
+  * Be concise and precise while describing your idea's.
+  
+  * Add technical information about implementation of your idea's.
+
+>Note: I don't mind if all proposals talk about the same ideas (actually it would make it easier for me to compare). what i want to see is what goals are you setting for yourself, and how you will achieve them.
