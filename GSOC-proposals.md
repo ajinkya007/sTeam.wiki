@@ -1,11 +1,14 @@
 the best way to show your strength as a candidate for GSOC is by showing your initiative in figuring out what needs to be done. look at the issues already here, or find new issues. figure out what can be done with sTeam.
 
-start with asking the question: what is sTeam good for?  
-think about projects and products that can be built with sTeam.
+learn how to build and install sTeam
 
-describe them, and add them to the wiki.
+ask yourself the question: what is sTeam good for?  
+think about projects and products that can be built with sTeam.  
+if you don't have any ideas, ask on irc.
 
-then figure out what would be helpful to build these things?  
+describe them projects, and add them to the wiki.
+
+then figure out what would be helpful to work on these projects?  
 what kind of tools would you want to achieve that.
 
 those are the tools you should be building over the summer.
