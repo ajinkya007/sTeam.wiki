@@ -11,7 +11,9 @@
   Think about projects and products that can be built with sTeam.  
 > If you don't have any ideas, ask on IRC - #steam-devel on Freenode.
 
-  * Describe them projects, and add them to the wiki for [Project Idea's](https://github.com/societyserver/sTeam/wiki/Tools-to-be-implemented---enhanced).  
+  * Describe them projects, and add them to the wiki for [Project Idea's](https://github.com/societyserver/sTeam/wiki/Ideas).
+
+  * Also see the current issues and the tools which are yet to be incorporated in the application. Refer the tool [ Enhancement ](https://github.com/societyserver/sTeam/wiki/Tools-to-be-implemented---enhanced)page.  
 
   * Figure out what would be helpful to work on these projects?  
   What kind of tools would you want to achieve that.
