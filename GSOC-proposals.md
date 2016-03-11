@@ -11,7 +11,7 @@
   Think about projects and products that can be built with sTeam.  
 > If you don't have any ideas, ask on IRC - #steam-devel on Freenode.
 
-  * Describe the projects, and add them to the wiki for [Project Idea's](https://github.com/societyserver/sTeam/wiki/Ideas).
+  * Describe the projects which can be done with sTeam, and add them to the wiki for[ sTeam Project's](https://github.com/societyserver/sTeam/wiki/sTeam-Project-Idea's).
 
   * Also see the current issues and the tools which are yet to be incorporated in the application. Refer the tool [ Enhancement ](https://github.com/societyserver/sTeam/wiki/Tools-to-be-implemented---enhanced)page.  
 
@@ -21,7 +21,8 @@
 
   * All of these ideas can be shared. Add them to the idea's list.
 
-  * Your proposal should not distinguish itself by having great ideas, but by having a good understanding of what it takes to build them.
+  * Your proposal doesn't need to distinguish itself by having great ideas, but by having a good understanding of what it takes to build them.
+>Note: I don't mind if all proposals talk about the same ideas (actually it would make it easier for me to compare). What I want to see is what goals are you setting for yourself, and how you will achieve them !!
 
   * Read the [Floss](http://write.flossmanuals.net/gsocstudentguide/) manual for GSOC guidlines.  
 
@@ -31,4 +32,3 @@
   
   * Add technical information about implementation of your idea's.
 
->Note: I don't mind if all proposals talk about the same ideas (actually it would make it easier for me to compare). What I want to see is what goals are you setting for yourself, and how you will achieve them !!
