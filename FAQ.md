@@ -44,11 +44,12 @@ Steam needs a new linux kernel (2.6 and above).
   The dependency constraints are rigid. During the installation procedure make a note that all the dependencies are resolved.
 
 > Note : Install mysql 5.6+ libraries which supports FULLTEXT Indexes for database.
-
-###Where can sTeam be used?  
-  sTeam is a remarkable collaboration platform, which interacts with a web interface and command line. It is a very good platform for sharing data, and collaborating work.
-
-###Where has been sTeam implemented before ?
+  
+###Where can sTeam be implemented?  
+  sTeam is a remarkable collaboration platform, which interacts with a web interface and command line. It is a very good platform for sharing data and collaborating work.
+  * sTeam is good to build websites where people collaborate and communicate over documents.
+  * sTeam Can be used as a knowledge sharing portal in schools or colleges where videos are streamed or the teacher gives a feedback on homework/assignments.
+  * In offices for collaboration of files which are sent through the hierarchy to be reviewed and receive feedback.
 
 ###Where is sTeam installed?
 In Linux the important pathes are as follows:
