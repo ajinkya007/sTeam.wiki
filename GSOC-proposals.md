@@ -19,7 +19,7 @@
   What kind of tools would you want to achieve that.
   Those are the tools you should be building over the summer.
 
-  * All of these ideas can be shared. Add them to the idea's list.
+  * All of these ideas can be shared. Add them to the [GSOC Idea's](https://github.com/societyserver/sTeam/wiki/GSOC-Ideas) list.
 
   * Your proposal doesn't need to distinguish itself by having great ideas, but by having a good understanding of what it takes to build them.
 >Note: I don't mind if all proposals talk about the same ideas (actually it would make it easier for me to compare). What I want to see is what goals are you setting for yourself, and how you will achieve them !!
