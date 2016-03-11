@@ -3,12 +3,12 @@
 
 - [ ] Integrate etherpad-lite
 
-#New Ideas 
+##New Ideas 
 
   * Integrate the sTeam shell into vim or emacs.
   * Open multiple tabs in single window while using edit.pike
 
-These are the various ideas on the enhancement of tools in sTeam collaboration platform,
+##These are the various ideas on the enhancement of tools in sTeam collaboration platform,
 
  * [***] Implementing TLS with pike clients.
  * Packaging to simplify deployment of sTeam
