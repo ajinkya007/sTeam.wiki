@@ -134,7 +134,7 @@ wget -c http://web.archive.org/web/http://steamware.open-steam.org/Webinterface/
 
 Open a new terminal window in the folder where you downloaded the web-2_2_17.spm file. Then run the following command:-
 ```
-/usr/local/lib/steam/bin/spm -i web-2_2_17.spm
+sudo /usr/local/lib/steam/bin/spm -i web-2_2_17.spm
 ```
 - Login at `https://localhost/` (username "root", password "steam")
 
@@ -172,7 +172,12 @@ chkconfig steam on
 
 Follow the steps below.
 ```
-killall -r steam
+sudo killall -r steam
+```  
+Or
+
+```
+sudo ./stop
 ```
 
 # Debugging and Error Resolution
