@@ -54,7 +54,7 @@ cd Pike-v7.8.866
 
 ```
 make
-make install
+sudo make install
 ```
 
 ##Install the dependencies
