@@ -39,7 +39,7 @@ yum install mysql-server mysql-devel bzip2-devel libjpeg-devel  libpng-devel zli
 
 ###Ubuntu 12.0+
 ```
-apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
+sudo apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
 ```
 
 _**Get the Pike v7.8.866 source from**_  https://launchpad.net/ubuntu/+archive/primary/+files/pike7.8_7.8.866.orig.tar.gz
@@ -66,7 +66,7 @@ yum install libxml2-devel libxslt-devel automake flex
 
 - For Ubuntu
 ```
-apt-get install libxml2-dev libxslt1-dev automake flex
+sudo apt-get install libxml2-dev libxslt1-dev automake flex
 ```
 
 
@@ -94,14 +94,14 @@ For CentOS
 
 For Ubuntu
 ```
-/etc/init.d/mysql start
+sudo /etc/init.d/mysql start
 ```
 
 And then run,
 
 ```
 ./build
-./install
+sudo ./install
 ```
 
 If the build script gave `dereferencing pointer to incomplete type'. Error on three lines in xslt.c. 411, 412 and 417`. This is because of the mismatch between the versions of `libxml2` installed in the machine and expected by the build script. Its expecting version 2.8.x and what I had was 2.9.1. Its possible to install an older version of `libxml2`, but quick (and dirty) solution would be patching the the lines 411, 412, 417 by changing, 
