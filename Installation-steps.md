@@ -290,6 +290,17 @@ for a in /opt/local/lib64 /opt/local/lib /sw/lib64 /sw/lib /usr/lib64 /usr/lib /
 
 > Note: Both these Solutions require root.
 
+##Miscellaneous
+If errors still persist make sure you have correct versions of libxml2, libxslt and Pike 
+
+1.) libxml2 version 2.8.0 (not latest) [Source Link](http://xmlsoft.org/sources/)
+
+2.) libxslt version 1.1.28 (latest, 16/03/2015) [Source Link](http://xmlsoft.org/sources/)
+
+3.) Pike v7.8 release 866 [Source Link](https://launchpad.net/ubuntu/+source/pike7.8/7.8.866-5)
+
+Ask on the IRC channel #steam-devel (freenode) if you need more help
+
 # Distro Specific Instructions
 
 ## UBUNTU 12.04 – 16.04 :
