@@ -3,6 +3,7 @@
 docker pull dolftax/steam:v1
 docker run -d dolftax/steam /usr/local/lib/steam
 ```
+[ For long term purpose, do the manual installation ]
 
 # Manual
 
@@ -75,14 +76,14 @@ sudo apt-get install libxml2-dev libxslt1-dev automake flex
 - Get steam 2.9 from git repo
 
 ```
-git clone http://github.com/ekita/sTeam.git
+git clone https://github.com/societyserver/sTeam.git
 ```
 
-- Git checkout steam-2.9-source
+- Git checkout societyserver-source
 
 ```
 cd sTeam
-git checkout steam-2.9-source
+git checkout societyserver-source
 ```
 -  Start mysql daemon (mysqld) 
 
