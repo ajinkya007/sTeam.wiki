@@ -228,9 +228,9 @@ If steam is present, then try dropping steam and try installation again in sourc
  
 ### Failed to connect to Database ( while installation):
 `
-  Failed to connect to database:  
-  1) Make sure mysql is running.  
-  2) Is a root pw for mysql set? Use --rootpw=pw to login.
+Failed to connect to database:  
+1) Make sure mysql is running.  
+2) Is a root pw for mysql set? Use --rootpw=pw to login.  
 `
 This error is usually one of the general errors.  
 Not many notice this, cause it is followed by “Installation finished successfully...”.  
@@ -244,19 +244,20 @@ The main reason for this is because the mysql daemon hasn't been started properl
 Mysql is started in different ways in different operating systems.
 In Ubuntu, the file to start the daemon is called mysql not mysqld. So do,
 
-`/etc/init.d/mysql start`
+`/etc/init.d/mysql start`  
 
 In CentOS6, it is mysqld itself.
 In CentOS7, you have to make use of systemctl to start. Mysqld has been shifted from init.d folder. Read /etc/init.d/README for syntax.
 
 You must get an OK back, or else there is something wrong with the mysql installation. (Just in case, do a stop before a start)  
+
 2)sTeam cannot access MySQL.  
 It happens if the user has set a password for the MySQL. This password needs to be added to the sTeam install script so that the application can access it and make the database during installation.  
 Find the `install` file in the sTeam directory.  
-Go to line no 41.
-`./setup`
-Replace this line with
-`./setup --rootpw="your_root_pwd"`  
+Go to line no 41.  
+`./setup`  
+Replace this line with    
+`./setup --rootpw="your_root_pwd"`    
 (your_root_pwd being your actual mysql password)
 
 ### Connection to sTeam server failed (Error while installing web Interface) :
