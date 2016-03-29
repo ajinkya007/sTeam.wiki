@@ -227,9 +227,20 @@ mysql>show databases;
 If steam is present, then try dropping steam and try installation again in source.
  
 ### Failed to connect to Database ( while installation):
+`
+  Failed to connect to database:  
+  1) Make sure mysql is running.  
+  2) Is a root pw for mysql set? Use --rootpw=pw to login.
+`
+This error is usually one of the general errors.  
+Not many notice this, cause it is followed by “Installation finished successfully...”.  
+There are two reasons for it:  
+1)MySQL is not running.  
+2)sTeam cannot access MySQL because it doesn't have the authorization to do so.  
 
-This error is usually the reason for General error 2. Not many notice this, cause it is followed by “Installation finished successfully...”. The main reason for this is because the mysql daemon hasn't been started properly.
-
+Solution for error resolution:
+1)MySQL not running.  
+The main reason for this is because the mysql daemon hasn't been started properly.
 Mysql is started in different ways in different operating systems.
 In Ubuntu, the file to start the daemon is called mysql not mysqld. So do,
 
@@ -238,7 +249,15 @@ In Ubuntu, the file to start the daemon is called mysql not mysqld. So do,
 In CentOS6, it is mysqld itself.
 In CentOS7, you have to make use of systemctl to start. Mysqld has been shifted from init.d folder. Read /etc/init.d/README for syntax.
 
-You must get an OK back, or else there is something wrong with the mysql installation. (Just in case, do a stop before a start)
+You must get an OK back, or else there is something wrong with the mysql installation. (Just in case, do a stop before a start)  
+2)sTeam cannot access MySQL.  
+It happens if the user has set a password for the MySQL. This password needs to be added to the sTeam install script so that the application can access it and make the database during installation.  
+Find the `install` file in the sTeam directory.  
+Go to line no 41.
+`./setup`
+Replace this line with
+`./setup --rootpw="your_root_pwd"`  
+(your_root_pwd being your actual mysql password)
 
 ### Connection to sTeam server failed (Error while installing web Interface) :
 
