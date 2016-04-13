@@ -128,7 +128,7 @@ sudo ./start
 ### Get the web interface
 
 ```
-wget -c http://web.archive.org/web/http://steamware.open-steam.org/Webinterface/download/web-2_2_17.spm
+wget -c https://raw.githubusercontent.com/societyserver/sTeam/steam-packages/web-2_2_17.spm
 ```
 
 - Install the webinterface with the spm tool
