@@ -41,9 +41,29 @@ yum install mysql-server mysql-devel bzip2-devel libjpeg-devel  libpng-devel zli
 ###Ubuntu 12.0+
 ```
 sudo apt-get install mysql-server libmysqld-dev bzip2 libjpeg-dev libpng-dev zlib1g-dev libpcre3-dev libfreetype6-dev libgmp-dev make nettle-dev
-```
+```  
 
-_**Get the Pike v7.8.866 source from**_  https://launchpad.net/ubuntu/+archive/primary/+files/pike7.8_7.8.866.orig.tar.gz
+### Pike Installation methods
+- Pike can be installed in two ways.  
+1.Compiling the source code and installing it.   
+2.Installing from the pike debian package.
+
+The following Pike packages are required by sTeam:  
+```
+pike7.8  
+pike7.8-bzip2  
+pike7.8-core  
+pike7.8-dev  
+pike7.8-gdbm  
+pike7.8-image  
+pike7.8-mysql  
+pike7.8-pcre  
+pike7.8-pg  
+pike7.8-svg
+``` 
+###1.Pike Installation from source
+
+_**Get the Pike v7.8.866 source from**_ [ubuntu launnchpad]( https://launchpad.net/ubuntu/+archive/primary/+files/pike7.8_7.8.866.orig.tar.gz)
 - Unpack the source
 
 ```
@@ -57,8 +77,18 @@ cd Pike-v7.8.866
 make
 sudo make install
 ```
+###2.Install Pike from the debian package
 
-##Install the dependencies
+Open a terminal window and run the following command.
+```
+sudo apt-get install pike7.8 pike7.8-bzip2 pike7.8-svg  
+```
+The pike7.8 debian package would install the following extra packages:`pike7.8-core pike7.8-dev pike7.8-gdbm pike7.8-image pike7.8-mysql pike7.8-pcre pike7.8-pg` which are needed by sTeam.
+
+- Installing pike from debian package should be the preferred way. The package version would vary depending upon your distribution. Pike version 7.8 is the preferred version for sTeam.
+- Changes in sTeam to work with pike version 8.0 are in progress.   
+
+##Install the sTeam dependencies
 
 - For CentOS
 ```
