@@ -54,11 +54,9 @@ pike7.8
 pike7.8-bzip2  
 pike7.8-core  
 pike7.8-dev  
-pike7.8-gdbm  
 pike7.8-image  
 pike7.8-mysql  
 pike7.8-pcre  
-pike7.8-pg  
 pike7.8-svg
 ``` 
 ###1.Pike Installation from source
@@ -83,7 +81,7 @@ Open a terminal window and run the following command.
 ```
 sudo apt-get install pike7.8 pike7.8-bzip2 pike7.8-svg  
 ```
-The pike7.8 debian package would install the following extra packages:`pike7.8-core pike7.8-dev pike7.8-gdbm pike7.8-image pike7.8-mysql pike7.8-pcre pike7.8-pg` which are needed by sTeam.
+The pike7.8 debian package would install the following extra packages:`pike7.8-core pike7.8-dev pike7.8-gdbm pike7.8-image pike7.8-mysql pike7.8-pcre pike7.8-pg` some of which are needed by sTeam.
 
 - Installing pike from debian package should be the preferred way. The package version would vary depending upon your distribution. Pike version 7.8 is the preferred version for sTeam.
 - Changes in sTeam to work with pike version 8.0 are in progress.   
