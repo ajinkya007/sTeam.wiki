@@ -11,4 +11,14 @@ Open sTeam is a collaboration platform developed at the University of Paderborn 
 
 For further questions you can also contact us directly:
 - steam.devel@societyserver.org (Developers mailing list)
-- #steam-devel on irc.freenode.net (Developers IRC channel)
+- #steam-devel on irc.freenode.net (Developers IRC channel)  
+
+How to subscribe to the developers mailing list.  
+1.Create your account on [societyserver.org](http://societyserver.org/register/register_en.html).    
+2.A verification email will be sent to your registered email.  
+3.Verify your account by clicking on the link provided in the email.   
+4.Subscribe to the sTeam.devel mailing list. The link is [sTeam.devel](https://societyserver.org/groups/sTeam.devel).  
+Please enter your sTeam login id and password.  
+5.Subscribe to the societyserver mailing list.  
+
+Users can also subscribe to other mailing lists of their choice by logging into the sTeam account and browsing the groups listed in the Groups tab in the home area.  
