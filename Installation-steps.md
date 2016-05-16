@@ -1,11 +1,29 @@
-# Docker
+sTeam can be installed and used in a development environment in two ways.  
+1.Using a Docker image  
+2.Manual Installation  
+Manual Installation would include installing Pike and it's dependencies followed by sTeam installation. 
+
+This tutorial on installation of sTeam is divided into the following sections:  
+1. sTeam installation using [Docker image](https://github.com/societyserver/sTeam/wiki/Installation-steps#sTeam-installation-using-docker-image)  
+2. Manual Installation: Installing [Pike and Pike dependencies](https://github.com/societyserver/sTeam/wiki/Installation-steps#manual-installation-installing-pike)  
+3. Manual Installation: Installing [sTeam](https://github.com/societyserver/sTeam/wiki/Installation-steps#manual-installation-installing-steam)  
+4. [Debugging and Error Resolution](https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution)   
+5. [Troubleshooting](https://github.com/societyserver/sTeam/wiki/Installation-steps#troubleshooting)  
+6. [Distro Specific Instruction](https://github.com/societyserver/sTeam/wiki/Installation-steps#distro-specific-instructions)  
+
+=================================================================================================================
+#Installation Steps
+=================================================================================================================
+# Section 1:  
+# sTeam installation using Docker image
 ```
 docker pull dolftax/steam:v1
 docker run -d dolftax/steam /usr/local/lib/steam
 ```
-[ For long term purpose, do the manual installation ]
+[ For long term purpose, do the manual installation ]  
 
-# Manual
+# Section 2:
+# Manual Installation: Installing Pike
 
 ## Pike - Installation
 
@@ -86,6 +104,10 @@ The pike7.8 debian package would install the following extra packages:`pike7.8-c
 - Installing pike from debian package should be the preferred way. The package version would vary depending upon your distribution. Pike version 7.8 is the preferred version for sTeam.
 - Changes in sTeam to work with pike version 8.0 are in progress.   
 
+
+# Section 3  
+# Manual Installation: Installing sTeam  
+
 ##Install the sTeam dependencies
 
 - For CentOS
@@ -96,9 +118,7 @@ yum install libxml2-devel libxslt-devel automake flex
 - For Ubuntu
 ```
 sudo apt-get install libxml2-dev libxslt1-dev automake flex
-```
-
-
+```  
 ## sTeam - Installation
 
 - Get steam 2.9 from git repo
@@ -207,8 +227,9 @@ Or
 
 ```
 sudo ./stop
-```
+```  
 
+# Section 4  
 # Debugging and Error Resolution
 
 > ##Important: /var/log/steam has log files that can be used to troubleshoot.
@@ -221,6 +242,7 @@ Uninstall the libxml2 version and install the one mentioned above.
 - If you have mysql installed and mysqld is running, and port 80 is not being used
 sTeam will start and you can see it running at http://localhost/
 
+# Section 5  
 # Troubleshooting
 
 Here is a list of few common errors most of us in the mailing list faced when trying to get the sTeam Server up and running:
@@ -348,9 +370,10 @@ If errors still persist make sure you have correct versions of libxml2, libxslt 
 
 3.) Pike v7.8 release 866 [Source Link](https://launchpad.net/ubuntu/+source/pike7.8/7.8.866-5)
 
-Ask on the IRC channel #steam-devel (freenode) if you need more help
+Ask on the IRC channel #steam-devel (freenode) if you need more help.  
 
-# Distro Specific Instructions
+# Section 6  
+# Distro Specific Instructions  
 
 ## UBUNTU 12.04 – 16.04 :
 
