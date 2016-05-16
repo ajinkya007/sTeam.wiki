@@ -4,7 +4,7 @@ sTeam can be installed and used in a development environment in two ways.
 Manual Installation would include installing Pike and it's dependencies followed by sTeam installation. 
 
 This tutorial on installation of sTeam is divided into the following sections:  
-1. sTeam installation using [Docker image](https://github.com/societyserver/sTeam/wiki/Installation-steps#sTeam-installation-using-docker-image)  
+1. sTeam installation using [Docker image](https://github.com/societyserver/sTeam/wiki/Installation-steps#steam-installation-using-docker-image)  
 2. Manual Installation: Installing [Pike and Pike dependencies](https://github.com/societyserver/sTeam/wiki/Installation-steps#manual-installation-installing-pike)  
 3. Manual Installation: Installing [sTeam](https://github.com/societyserver/sTeam/wiki/Installation-steps#manual-installation-installing-steam)  
 4. [Debugging and Error Resolution](https://github.com/societyserver/sTeam/wiki/Installation-steps#debugging-and-error-resolution)   
