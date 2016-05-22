@@ -27,9 +27,15 @@ Make debug client more interactive.
 
 Please feel free to add ideas on this list.
 
-Plan for GSOC - 2016  
-1. Fix the edit script - siddhant  
-2. Add the functionality to open multiple tabs in vim for multiple files. - siddhant  
-3. Add the command to create groups to steam-shell - siddhant  
-4. Implementing TLS for COAL to make it COALS - siddhant  
-5. Integrate steam-shell into vim or emacs - siddhant  
+###Roadmap and Work Distribution on sTeam for GSOC-2016  
+
+| Tasks                                          | aj007 | siddhant | 
+|------------------------------------------------|:-----:|:--------:| 
+| Fix the edit script. |  |  X |  
+| Add the functionality to open multiple tabs in vim for multiple files.| | X |
+| Add the command to create groups to steam-shell. | | X | 
+| Implementing TLS for COAL to make it COALS. | | X | 
+| Integrate steam-shell into vim or emacs. | X | | 
+| Simplifying the deployment of sTeam | X | | 
+| Improve the import and export from git scripts. | X | | 
+| Sending Mails through commandline | X | | 
