@@ -27,7 +27,10 @@ Make debug client more interactive.
 
 Please feel free to add ideas on this list.
 
-###Roadmap and Work Distribution on sTeam for GSOC-2016  
+###Roadmap and Work Distribution on sTeam for GSOC-2016
+
+These will be implemented throughout the summer in GSOC'16 
+> Note: The tasks have been written considering their ease, priority and order of development by the user individually. 
 
 | Tasks                                          | aj007 | siddhant | 
 |------------------------------------------------|:-----:|:--------:| 
@@ -38,6 +41,15 @@ Please feel free to add ideas on this list.
 | Add login command to allow relogin in debug.pike | | X |  
 | Add a command similar to look to debug.pike | | X |  
 | Integrate steam-shell into vim or emacs. | X | | 
-| Simplifying the deployment of sTeam | X | | 
 | Improve the import and export from git scripts. | X | | 
 | Sending Mails through commandline | X | | 
+| Create user through commandline | X ||
+| Generate error logs and display them in CLI| X | |
+| Add more utility to the steam-shell| X | |
+| Testing the REST API and keep it stable| X ||
+| write test cases to test sTeam | X ||
+| Collaborate to the web interface and make utilities accessible from CLI | X ||
+| Test the web-interface and write test cases| X ||
+| Create a .deb and rpm package, docker image and salt configuration module for easy deployment | X ||
+| Document the work done | X ||
+
