@@ -36,6 +36,7 @@ Please feel free to add ideas on this list.
 | Add the functionality to open multiple tabs in vim for multiple files.| | X |
 | Add the command to create groups to steam-shell. | | X | 
 | Add login command to allow relogin in debug.pike | | X |  
+| Add a command similar to look to debug.pike | | X |  
 | Integrate steam-shell into vim or emacs. | X | | 
 | Simplifying the deployment of sTeam | X | | 
 | Improve the import and export from git scripts. | X | | 
