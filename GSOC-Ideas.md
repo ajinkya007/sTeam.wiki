@@ -53,3 +53,20 @@ These will be implemented throughout the summer in GSOC'16
 | Create a .deb and rpm package, docker image and salt configuration module for easy deployment | X ||
 | Document the work done | X ||
 
+
+###Roadmap and Work Distribution of sTeam-web-interface for GSOC-2016
+
+These will be implemented throughout the summer in GSOC'16
+
+| Tasks                                          | Links |
+|------------------------------------------------|:-----:|
+| Implement controller for create room/document modals | [Issue-1](https://github.com/AkhilHector/sTeam-web-UI/issues/1) |
+| Give scope for drag/move mechanisms | [Issue-2](https://github.com/AkhilHector/sTeam-web-UI/issues/2) |
+| Implementing Search and Sort functionality | [Issue-3](https://github.com/AkhilHector/sTeam-web-UI/issues/3) |
+| Support for mp3 files | [Issue-4](https://github.com/AkhilHector/sTeam-web-UI/issues/4) |
+| Extend interface's support different mime-types | [Issue-5](https://github.com/AkhilHector/sTeam-web-UI/issues/5) |
+| Integrate an Editor to the work area | [Issue-6](https://github.com/AkhilHector/sTeam-web-UI/issues/6) |
+| Enable save option to the editor | [Issue-7](https://github.com/AkhilHector/sTeam-web-UI/issues/7) |
+| Integrate the comments controller | [Issue-8](https://github.com/AkhilHector/sTeam-web-UI/issues/8) |
+| Gulp the things | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/9) |
+
