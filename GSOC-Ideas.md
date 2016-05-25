@@ -32,15 +32,15 @@ Please feel free to add ideas on this list.
 These will be implemented throughout the summer in GSOC'16 
 > Note: The tasks have been written considering their ease, priority and order of development by the user individually. 
 
-| Tasks                                          | aj007 | siddhant | 
-|------------------------------------------------|:-----:|:--------:| 
-| Fix the edit script. |  |  X |  
+| Tasks                                          | aj007 | siddhant | Issue | 
+|------------------------------------------------|:-----:|:--------:| :----------:|
+| Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)| 
 | Implementing TLS for COAL to make it COALS. | | X | 
 | Add the functionality to open multiple tabs in vim for multiple files.| | X |
 | Add the command to create groups to steam-shell. | | X | 
 | Add login command to allow relogin in debug.pike | | X |  
 | Add a command similar to look to debug.pike | | X |  
-| Integrate steam-shell into vim or emacs. | X | | 
+| Integrate steam-shell into vim or emacs. | X | | [Issue-37](https://github.com/societyserver/sTeam/issues/37) |
 | Improve the import and export from git scripts. | X | | 
 | Sending Mails through commandline | X | | 
 | Create user through commandline | X ||
