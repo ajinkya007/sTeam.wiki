@@ -35,6 +35,7 @@ These will be implemented throughout the summer in GSOC'16
 | Tasks                                          | aj007 | siddhant | Issue | 
 |------------------------------------------------|:-----:|:--------:| :----------:|
 | Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)| 
+|Extebd edit command for multiple files|| X | 
 | Implementing TLS for COAL to make it COALS. | | X | 
 | Add the functionality to open multiple tabs in vim for multiple files.| | X |
 | Add the command to create groups to steam-shell. | | X | 
