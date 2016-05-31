@@ -35,9 +35,10 @@ These will be implemented throughout the summer in GSOC'16
 | Tasks                                          | aj007 | siddhant | Issue | 
 |------------------------------------------------|:-----:|:--------:| :----------:|
 | Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)| 
-| Extend edit command for multiple files|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|
+| Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|
 | Implementing TLS for COAL to make it COALS. | | X | 
-| Add the functionality to open multiple tabs in vim for multiple files.| | X |
+| Add the functionality to open files from inside vim| | X |
+| Write a plugin to make closing of files easier by closing the logs automatically.| | X |
 | Add the command to create groups to steam-shell. | | X | 
 | Add login command to allow relogin in debug.pike | | X |  
 | Add a command similar to look to debug.pike | | X |  
