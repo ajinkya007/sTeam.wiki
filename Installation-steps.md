@@ -16,9 +16,21 @@ This tutorial on installation of sTeam is divided into the following sections:
 =================================================================================================================
 # Section 1:  
 # sTeam installation using Docker image
+
+### Docker image generated in GSOC 2015.
 ```
 docker pull dolftax/steam:v1
 docker run -d dolftax/steam /usr/local/lib/steam
+```
+This is the old docker image for the project.
+
+### Docker image generated in GSOC 2016.
+This docker image contains all the necessary dependencies to start the sTeam server.  
+It also includes the sTeam UI and the Rest API along with it's dependencies. These have already been installed and developer can start collaborating to it.
+The docker image can be found on [Docker Hub](https://hub.docker.com/r/ajinkya007/societyserver/).
+```
+docker pull ajinkya007/societyserver 
+docker run -i -t ajinkya007/societyserver /bin/bash
 ```
 [ For long term purpose, do the manual installation ]  
 
