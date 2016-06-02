@@ -71,9 +71,8 @@ These will be implemented throughout the summer in GSOC'16
 | Enable save option to the editor | [Issue-7](https://github.com/AkhilHector/sTeam-web-UI/issues/7) |
 | Integrate the comments controller | [Issue-8](https://github.com/AkhilHector/sTeam-web-UI/issues/8) |
 | Gulp the things | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/9) |
-|------------------------------------------------|:-----:|
-| Tasks - Medium Priority                        | Links |
-|------------------------------------------------|:-----:|
+| | | 
+|**Tasks - Medium Priority**                         | **Links** |
 | Give scope to the user to recover forgotten password | [TBD]() |
 | Enable Users to Signup using the new web interface | [TBD]() |
 | Add a contact page to the new web interface | [TBD]() |
