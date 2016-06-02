@@ -60,7 +60,7 @@ These will be implemented throughout the summer in GSOC'16
 
 These will be implemented throughout the summer in GSOC'16
 
-| Tasks                                          | Links |
+| Tasks - High Priority                          | Links |
 |------------------------------------------------|:-----:|
 | Implement controller for create room/document modals | [Issue-1](https://github.com/AkhilHector/sTeam-web-UI/issues/1) |
 | Give scope for drag/move mechanisms | [Issue-2](https://github.com/AkhilHector/sTeam-web-UI/issues/2) |
@@ -71,3 +71,9 @@ These will be implemented throughout the summer in GSOC'16
 | Enable save option to the editor | [Issue-7](https://github.com/AkhilHector/sTeam-web-UI/issues/7) |
 | Integrate the comments controller | [Issue-8](https://github.com/AkhilHector/sTeam-web-UI/issues/8) |
 | Gulp the things | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/9) |
+|------------------------------------------------|:-----:|
+| Tasks - Medium Priority                        | Links |
+|------------------------------------------------|:-----:|
+| Give scope to the user to recover forgotten password | [TBD]() |
+| Enable Users to Signup using the new web interface | [TBD]() |
+| Add a contact page to the new web interface | [TBD]() |
