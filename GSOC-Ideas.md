@@ -36,7 +36,7 @@ These will be implemented throughout the summer in GSOC'16
 |------------------------------------------------|:-----:|:--------:| :----------:|
 | Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)| 
 | Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|
-| Implementing TLS for COAL to make it COALS. | | X | 
+| Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47) 
 | Add the functionality to open files from inside vim| | X |
 | Write a plugin to make closing of files easier by closing the logs automatically.| | X |
 | Add the command to create groups to steam-shell. | | X | 
