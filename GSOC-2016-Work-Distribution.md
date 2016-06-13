@@ -19,9 +19,9 @@ These will be implemented throughout the summer in GSOC'16
 | Integrate steam-shell into vim or emacs. | X | | [Issue-37](https://github.com/societyserver/sTeam/issues/37) [Issue-43](https://github.com/societyserver/sTeam/issues/43) [Issue-49](https://github.com/societyserver/sTeam/issues/49) | [PR-41] (https://github.com/societyserver/sTeam/pull/41) [PR-48] (https://github.com/societyserver/sTeam/pull/48) [PR-51] (https://github.com/societyserver/sTeam/pull/51) |
 | Improve the import and export from git scripts. | X | |[Issue-9](https://github.com/societyserver/sTeam/issues/9) [Issue-14](https://github.com/societyserver/sTeam/issues/14) [Issue-18](https://github.com/societyserver/sTeam/issues/18) [Issue-19](https://github.com/societyserver/sTeam/issues/19) [Issue-46](https://github.com/societyserver/sTeam/issues/46)  | [PR-41] (https://github.com/societyserver/sTeam/pull/41) [PR-54] (https://github.com/societyserver/sTeam/pull/54) [PR-55] (https://github.com/societyserver/sTeam/pull/55) |
 | Sending Mails through commandline | X | | | |
-| Create user through commandline | X | | | |
+| Create user through commandline | X | | [Issue-58](https://github.com/societyserver/sTeam/issues/58) | [PR-59](https://github.com/societyserver/sTeam/pull/59) |
 | Generate error logs and display them in CLI| X | | | |
-| Add more utility to the steam-shell| X | | | |
+| Add more utility to the steam-shell| X | | [Issue-56](https://github.com/societyserver/sTeam/issues/56) | [PR-57](https://github.com/societyserver/sTeam/pull/57) |
 | Testing the REST API and keep it stable| X | | | |
 | write test cases to test sTeam | X | | | |
 | Collaborate to the web interface and make utilities accessible from CLI | X | | | |
