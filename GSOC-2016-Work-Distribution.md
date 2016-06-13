@@ -4,7 +4,7 @@ These will be implemented throughout the summer in GSOC'16
 > Note: The tasks have been written considering their ease, priority and order of development by the user individually. These include the issue's faced by the user and the PR's to solve them. 
 
 | Tasks                                          | aj007 | siddhant | Issue | PR |
-|--------------------------------------------------|:-----:|:--------:| :--------:| :---------: |
+|----------------------------------------------------------|:-----:|:--------:| :------:| :-------: |
 | Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)|  
 | Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)| | 
 | Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| |
@@ -17,9 +17,9 @@ These will be implemented throughout the summer in GSOC'16
 |Edit script modifications| X | | [Issue-20](https://github.com/societyserver/sTeam/issues/20) [Issue-29](https://github.com/societyserver/sTeam/issues/29) [Issue-43](https://github.com/societyserver/sTeam/issues/43)| [PR-44] (https://github.com/societyserver/sTeam/pull/44) [PR-48] (https://github.com/societyserver/sTeam/pull/48) | 
 |Indentation of output in steal-shell. | X | | [Issue-24](https://github.com/societyserver/sTeam/issues/24)| [PR-42] (https://github.com/societyserver/sTeam/pull/42) |
 | Integrate steam-shell into vim or emacs. | X | | [Issue-37](https://github.com/societyserver/sTeam/issues/37) [Issue-43](https://github.com/societyserver/sTeam/issues/43) [Issue-49](https://github.com/societyserver/sTeam/issues/49) | [PR-41] (https://github.com/societyserver/sTeam/pull/41) [PR-48] (https://github.com/societyserver/sTeam/pull/48) [PR-51] (https://github.com/societyserver/sTeam/pull/51) |
-| Improve the import and export from git scripts. | X | |[Issue-9](https://github.com/societyserver/sTeam/issues/9) [Issue-14](https://github.com/societyserver/sTeam/issues/14) [Issue-18](https://github.com/societyserver/sTeam/issues/18) [Issue-19](https://github.com/societyserver/sTeam/issues/19) [Issue-46](https://github.com/societyserver/sTeam/issues/46)  | [PR-41] (https://github.com/societyserver/sTeam/pull/41) [PR-54] (https://github.com/societyserver/sTeam/pull/54) [PR-55] (https://github.com/societyserver/sTeam/pull/55) |
-| Sending Mails through commandline | X | | | |
+| Improve the import and export from git scripts. | X | |[Issue-9](https://github.com/societyserver/sTeam/issues/9) [Issue-14](https://github.com/societyserver/sTeam/issues/14) [Issue-18](https://github.com/societyserver/sTeam/issues/18) [Issue-19](https://github.com/societyserver/sTeam/issues/19) [Issue-46](https://github.com/societyserver/sTeam/issues/46)  | [PR-41](https://github.com/societyserver/sTeam/pull/41) [PR-54](https://github.com/societyserver/sTeam/pull/54) [PR-55](https://github.com/societyserver/sTeam/pull/55) |
 | Create user through commandline | X | | [Issue-58](https://github.com/societyserver/sTeam/issues/58) | [PR-59](https://github.com/societyserver/sTeam/pull/59) |
+| Sending Mails through commandline | X | | | |
 | Generate error logs and display them in CLI| X | | | |
 | Add more utility to the steam-shell| X | | [Issue-56](https://github.com/societyserver/sTeam/issues/56) | [PR-57](https://github.com/societyserver/sTeam/pull/57) |
 | Testing the REST API and keep it stable| X | | | |
