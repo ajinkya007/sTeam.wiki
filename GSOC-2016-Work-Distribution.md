@@ -13,6 +13,8 @@ These will be implemented throughout the summer in GSOC'16
 | Add the command to create groups to steam-shell. | | X | |
 | Add login command to allow relogin in debug.pike | | X |  |
 | Add a command similar to look to debug.pike | | X |  |
+| Write test cases to keep the software error free. | | X | |
+| Documentation. | | X | |
 | Make changes in the Makefile for installation of sTeam.| X | |[Issue-25](https://github.com/societyserver/sTeam/issues/25) [Issue-27](https://github.com/societyserver/sTeam/issues/27)|[PR-26] (https://github.com/societyserver/sTeam/pull/26) |
 |Edit script modifications| X | | [Issue-20](https://github.com/societyserver/sTeam/issues/20) [Issue-29](https://github.com/societyserver/sTeam/issues/29) [Issue-43](https://github.com/societyserver/sTeam/issues/43)| [PR-44] (https://github.com/societyserver/sTeam/pull/44) [PR-48] (https://github.com/societyserver/sTeam/pull/48) | 
 |Indentation of output in steal-shell. | X | | [Issue-24](https://github.com/societyserver/sTeam/issues/24)| [PR-42] (https://github.com/societyserver/sTeam/pull/42) |
