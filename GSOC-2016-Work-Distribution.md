@@ -9,7 +9,7 @@ These will be implemented throughout the summer in GSOC'16
 | Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|[PR-40](https://github.com/societyserver/sTeam/pull/40) | 
 | Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| [PR-50](https://github.com/societyserver/sTeam/pull/50) |
 | Add the functionality to open files from inside vim| | X | [Issue-53](https://github.com/societyserver/sTeam/issues/53)| [PR-61](https://github.com/societyserver/sTeam/pull/61) |
-| Write a plugin to make closing of files easier by closing the logs automatically.| | X | |
+| Write a plugin to make closing of files easier by closing the logs automatically.| | X | [Issue-62](https://github.com/societyserver/sTeam/issues/62) |
 | Add the command to create groups to steam-shell. | | X | |
 | Add login command to allow relogin in debug.pike | | X |  |
 | Add a command similar to look to debug.pike | | X |  |
