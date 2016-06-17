@@ -13,6 +13,7 @@ These will be implemented throughout the summer in GSOC'16
 | Add the command to create groups to steam-shell. | | X | |
 | Add login command to allow relogin in debug.pike | | X |  |
 | Add a command similar to look to debug.pike | | X |  |
+| Add a detailed help command to make sTeam easier to use for new users. | | X | |
 | Write test cases to keep the software error free. | | X | |
 | Documentation. | | X | |
 | Make changes in the Makefile for installation of sTeam.| X | |[Issue-25](https://github.com/societyserver/sTeam/issues/25) [Issue-27](https://github.com/societyserver/sTeam/issues/27)|[PR-26] (https://github.com/societyserver/sTeam/pull/26) |
