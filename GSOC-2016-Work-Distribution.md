@@ -5,10 +5,10 @@ These will be implemented throughout the summer in GSOC'16
 
 | Tasks                                          | aj007 | siddhant | Issue | PR |
 |----------------------------------------------------------|:-----:|:--------:| :------:| :-------: |
-| Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)|  
-| Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)| | 
-| Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| |
-| Add the functionality to open files from inside vim| | X | [Issue-53](https://github.com/societyserver/sTeam/issues/53)| |
+| Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)|[PR-36](https://github.com/societyserver/sTeam/pull/36)|  
+| Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|[PR-40](https://github.com/societyserver/sTeam/pull/40) | 
+| Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| [PR-50](https://github.com/societyserver/sTeam/pull/50) |
+| Add the functionality to open files from inside vim| | X | [Issue-53](https://github.com/societyserver/sTeam/issues/53)| [PR-61](https://github.com/societyserver/sTeam/pull/61) |
 | Write a plugin to make closing of files easier by closing the logs automatically.| | X | |
 | Add the command to create groups to steam-shell. | | X | |
 | Add login command to allow relogin in debug.pike | | X |  |
