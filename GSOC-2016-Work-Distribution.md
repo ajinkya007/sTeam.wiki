@@ -16,7 +16,7 @@ These will be implemented throughout the summer in GSOC'16
 | Add a detailed help command to make sTeam easier to use for new users. | | X | |
 | Write test cases to keep the software error free. | | X | |
 | Documentation. | | X | |
-| Make changes in the Makefile for installation of sTeam.| X | |[Issue-25](https://github.com/societyserver/sTeam/issues/25) [Issue-27](https://github.com/societyserver/sTeam/issues/27)|[PR-26] (https://github.com/societyserver/sTeam/pull/26) |
+| Make changes in the Makefile for installation of sTeam.| X | |[Issue-25](https://github.com/societyserver/sTeam/issues/25) [Issue-27](https://github.com/societyserver/sTeam/issues/27)|[PR-66] (https://github.com/societyserver/sTeam/pull/66) [PR-67] (https://github.com/societyserver/sTeam/pull/67) |
 |Edit script modifications| X | | [Issue-20](https://github.com/societyserver/sTeam/issues/20) [Issue-29](https://github.com/societyserver/sTeam/issues/29) [Issue-43](https://github.com/societyserver/sTeam/issues/43)| [PR-44] (https://github.com/societyserver/sTeam/pull/44) [PR-48] (https://github.com/societyserver/sTeam/pull/48) | 
 |Indentation of output in steal-shell. | X | | [Issue-24](https://github.com/societyserver/sTeam/issues/24)| [PR-42] (https://github.com/societyserver/sTeam/pull/42) |
 | Integrate steam-shell into vim or emacs. | X | | [Issue-37](https://github.com/societyserver/sTeam/issues/37) [Issue-43](https://github.com/societyserver/sTeam/issues/43) [Issue-49](https://github.com/societyserver/sTeam/issues/49) | [PR-41] (https://github.com/societyserver/sTeam/pull/41) [PR-48] (https://github.com/societyserver/sTeam/pull/48) [PR-51] (https://github.com/societyserver/sTeam/pull/51) |
