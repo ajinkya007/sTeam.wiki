@@ -1,11 +1,15 @@
 #COMMANDS
 - **list:** 
+
 List Gates/Exits, Documents, Containers, Groups.
-list <object> (Object: gates/rooms/exits/documents/groups)
+
+list \<object\> (Object: gates/rooms/exits/documents/groups)
 
 - **goto:** 
+
 Goto a Room using a full path to the Room.
-goto <fullpath to room>
+
+goto \<fullpath to room\>
 
 #FAQ
 - **Why do we need command line for sTeam?**
