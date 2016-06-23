@@ -57,19 +57,19 @@ List your inventory, that is, the content of your rucksack.
 
 Edit files in the current Room.
 
-edit <filename1> <filename2> ...
+edit \<filename1\> \<filename2\> ...
 
 - **join:**
 
 Join a group.
 
-join <group_name>
+join \<group_name\>
 
 - **leave:**
 
 Leave a group.
 
-leave <group_name>
+leave \<group_name\>
 
 #FAQ
 - **Why do we need command line for sTeam?**
