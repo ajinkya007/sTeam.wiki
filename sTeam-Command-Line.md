@@ -1,5 +1,5 @@
 #COMMANDS
--**list:** list <object> (Object: gates/rooms/exits/documents/groups)
+- **list:** list <object> (Object: gates/rooms/exits/documents/groups)
 
 
 #FAQ
