@@ -3,7 +3,7 @@
 
 List Gates/Exits, Documents, Containers, Groups.
 
-list \<object\> (Object: gates/rooms/exits/documents/groups)
+list \<object\> 
 
 - **goto:** 
 
