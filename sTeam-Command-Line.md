@@ -11,6 +11,66 @@ Goto a Room using a full path to the Room.
 
 goto \<fullpath to room\>
 
+- **title:**
+
+Set the description of the current user.
+
+title \<description to be set\>
+
+- **room:**
+
+Describe the Room you are currently in.
+
+- **look:**
+
+Look around the Room. List out the Documents, Containers, Gates and Rooms in the current room
+
+- **take:**
+
+Copy a object in your inventory. It adds the object to your rucksack which can be looked into using command inventory or i.
+
+take \<object\>
+
+- **gothrough:**
+
+Go through a gate or an exit.
+
+gothrough \<gate/exit\>
+
+- **create:**
+
+Create an object (File/Container/Exit/Group). Provide the full path of the destination or a . if you want it in current folder.
+
+create \<object\> \<name of the object\> \<location of object. '.' for current room\>
+
+- **peek:**
+
+Peek through a container to see the containers and files inside it.
+
+peek \<container\>
+
+- **inventory:**
+
+List your inventory, that is, the content of your rucksack.
+
+- **edit:** 
+
+Edit files in the current Room.
+
+edit <filename1> <filename2> ...
+
+- **join:**
+
+Join a group.
+
+join <group_name>
+
+- **leave:**
+
+Leave a group.
+
+leave <group_name>
+
 #FAQ
 - **Why do we need command line for sTeam?**
 
