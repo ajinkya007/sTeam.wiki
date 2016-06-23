@@ -1,3 +1,7 @@
+#COMMANDS
+-**list:** list <object> (Object: gates/rooms/exits/documents/groups)
+
+
 #FAQ
 - **Why do we need command line for sTeam?**
 
