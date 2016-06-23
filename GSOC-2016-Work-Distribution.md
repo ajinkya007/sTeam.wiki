@@ -10,7 +10,7 @@ These will be implemented throughout the summer in GSOC'16
 | Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| [PR-50](https://github.com/societyserver/sTeam/pull/50) |
 | Add the functionality to open files from inside vim| | X | [Issue-53](https://github.com/societyserver/sTeam/issues/53)| [PR-61](https://github.com/societyserver/sTeam/pull/61) |
 | Write a plugin to make closing of files easier by closing the logs automatically.| | X | [Issue-62](https://github.com/societyserver/sTeam/issues/62) | [PR-65](https://github.com/societyserver/sTeam/pull/65) |
-| Add the command to create groups to steam-shell. | | X | |
+| Add the command to create groups to steam-shell. | | X |[Issue-68](https://github.com/societyserver/sTeam/issues/68) |[PR-77](https://github.com/societyserver/sTeam/pull/77) |
 | Add login command to allow relogin in debug.pike | | X |  |
 | Add a command similar to look to debug.pike | | X |  |
 | Add a detailed help command to make sTeam easier to use for new users. | | X | |
