@@ -39,19 +39,21 @@ These will be implemented throughout the summer in GSOC'16
 
 These will be implemented throughout the summer in GSOC'16
 
-| Tasks - High Priority                          | Links |
-|------------------------------------------------|:-----:|
-| Implement controller for create room/document modals | [Issue-1](https://github.com/AkhilHector/sTeam-web-UI/issues/1) |
-| Give scope for drag/move mechanisms | [Issue-2](https://github.com/AkhilHector/sTeam-web-UI/issues/2) |
-| Implementing Search and Sort functionality | [Issue-3](https://github.com/AkhilHector/sTeam-web-UI/issues/3) |
-| Support for mp3 files | [Issue-4](https://github.com/AkhilHector/sTeam-web-UI/issues/4) |
-| Extend interface's support different mime-types | [Issue-5](https://github.com/AkhilHector/sTeam-web-UI/issues/5) |
-| Integrate an Editor to the work area | [Issue-6](https://github.com/AkhilHector/sTeam-web-UI/issues/6) |
+| Tasks - High Priority                          | Links | Status |
+|------------------------------------------------|:-----:| :-----:|
+| Implement controller for create room/document modals | [Issue-1](https://github.com/AkhilHector/sTeam-web-UI/issues/1) | Done |
+| Give scope for drag/move mechanisms | [Issue-2](https://github.com/AkhilHector/sTeam-web-UI/issues/2) | |
+| Implementing Search and Sort functionality | [Issue-3](https://github.com/AkhilHector/sTeam-web-UI/issues/3) | |
+| Support for mp3 files | [Issue-4](https://github.com/AkhilHector/sTeam-web-UI/issues/4) | |
+| Extend interface's support different mime-types | [Issue-5](https://github.com/AkhilHector/sTeam-web-UI/issues/5) | |
+| Integrate an Editor to the work area | [Issue-6](https://github.com/AkhilHector/sTeam-web-UI/issues/6) | Done |
 | Enable save option to the editor | [Issue-7](https://github.com/AkhilHector/sTeam-web-UI/issues/7) |
-| Integrate the comments controller | [Issue-8](https://github.com/AkhilHector/sTeam-web-UI/issues/8) |
-| Gulp the things | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/9) |
-| | | 
+| Integrate the comments controller | [Issue-8](https://github.com/AkhilHector/sTeam-web-UI/issues/8) | Done |
+| Gulp the things | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/9) | |
+| List of files to be added to sTeam to serve the web interface | [Issue-9](https://github.com/AkhilHector/sTeam-web-UI/issues/10) | Done |
+| Port the `newUI` and drop the old interface | [Issue-11](https://github.com/AkhilHector/sTeam-web-UI/issues/11) | Half-Done |
+| | |
 |**Tasks - Medium Priority**                         | **Links** |
 | Give scope to the user to recover forgotten password | [TBD]() |
-| Enable Users to Signup using the new web interface | [TBD]() |
+| Enable Users to Signup using the new web interface | [TBD]() | Done |
 | Add a contact page to the new web interface | [TBD]() |
