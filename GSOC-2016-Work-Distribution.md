@@ -13,7 +13,7 @@ These will be implemented throughout the summer in GSOC'16
 | Add the command to create groups to steam-shell. | | X |[Issue-68](https://github.com/societyserver/sTeam/issues/68) |[PR-77](https://github.com/societyserver/sTeam/pull/77) |
 | Add login command to allow relogin in debug.pike | | X | [Issue-87](https://github.com/societyserver/sTeam/issues/87) | [PR-89](https://github.com/societyserver/sTeam/pull/89) |
 | Remove repeated code used for login | | X | [Issue-91](https://github.com/societyserver/sTeam/issues/91) | [PR-92](https://github.com/societyserver/sTeam/pull/92)|
-| Add a detailed help command to make sTeam easier to use for new users. | | X | [Issue-30](https://github.com/societyserver/sTeam/issues/30) | [PE-95](https://github.com/societyserver/sTeam/pull/95) |
+| Add a detailed help command to make sTeam easier to use for new users. | | X | [Issue-30](https://github.com/societyserver/sTeam/issues/30) | [PR-95](https://github.com/societyserver/sTeam/pull/95) |
 | Change gothrough to enter and allow them to enter rooms as well. | | X |  |
 | Change the output of look command and show rooms and gates under the same section | | X | |
 | Write test cases to keep the software error free. | | X | |
