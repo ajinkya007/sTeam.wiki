@@ -10,7 +10,7 @@ These will be implemented throughout the summer in GSOC'16
 | Implementing TLS for COAL to make it COALS. | | X | [Issue-47](https://github.com/societyserver/sTeam/issues/47)| [PR-50](https://github.com/societyserver/sTeam/pull/50) |
 | Add the functionality to open files from inside vim| | X | [Issue-53](https://github.com/societyserver/sTeam/issues/53)| [PR-61](https://github.com/societyserver/sTeam/pull/61) |
 | Write a plugin to make closing of files easier by closing the logs automatically.| | X | [Issue-62](https://github.com/societyserver/sTeam/issues/62) | [PR-65](https://github.com/societyserver/sTeam/pull/65) |
-| Add the command to create groups to steam-shell. | | X |[Issue-68](https://github.com/societyserver/sTeam/issues/68) |[PR-77](https://github.com/societyserver/sTeam/pull/77) |
+| Add the command to create groups to steam-shell. | | X |[Issue-68](https://github.com/societyserver/sTeam/issues/68) [Issue-97](https://github.com/societyserver/sTeam/issues/97) |[PR-77](https://github.com/societyserver/sTeam/pull/77) [PR-98](https://github.com/societyserver/sTeam/pull/98) |
 | Add login command to allow relogin in debug.pike | | X | [Issue-87](https://github.com/societyserver/sTeam/issues/87) | [PR-89](https://github.com/societyserver/sTeam/pull/89) |
 | Remove repeated code used for login | | X | [Issue-91](https://github.com/societyserver/sTeam/issues/91) | [PR-92](https://github.com/societyserver/sTeam/pull/92)|
 | Add a detailed help command to make sTeam easier to use for new users. | | X | [Issue-30](https://github.com/societyserver/sTeam/issues/30) | [PR-95](https://github.com/societyserver/sTeam/pull/95) |
