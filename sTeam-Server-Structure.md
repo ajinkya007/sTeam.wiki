@@ -82,7 +82,6 @@ The pike files in this directory are used for the manipulation actions to be per
 
 This directory contains the pike files which are required for forming the http, coal, ftp, imap and pop3 connections.
 
-The 
 ##services
 
 These are the services which start when the server is started. These services include the fulltext, graphic, search, spm and tex services. The error log for these services can be seen in `/var/log/steam/` directory.
