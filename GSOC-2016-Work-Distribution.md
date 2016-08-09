@@ -3,7 +3,7 @@
 These will be implemented throughout the summer in GSOC'16 
 > Note: The tasks have been written considering their ease, priority and order of development by the user individually. These include the issue's faced by the user and the PR's to solve them. 
 
-| Tasks                                          | aj007 | siddhant | Issue | PR   |
+| Tasks                                          | aj007 | siddhant | Issue |  PR |
 |----------------------------------------------------------|:-----:|:--------:| :------:| :-------: |
 | Fix the edit script. |  |  X | [Issue-34](https://github.com/societyserver/sTeam/issues/34)|[PR-36](https://github.com/societyserver/sTeam/pull/36)|  
 | Extend edit command for multiple files. Each file opens in its own tab|| X | [Issue-38](https://github.com/societyserver/sTeam/issues/38)|[PR-40](https://github.com/societyserver/sTeam/pull/40) | 
