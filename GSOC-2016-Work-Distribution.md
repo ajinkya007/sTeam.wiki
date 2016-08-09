@@ -16,7 +16,7 @@ These will be implemented throughout the summer in GSOC'16
 | Add a detailed help command to make sTeam easier to use for new users. | | X | [Issue-30](https://github.com/societyserver/sTeam/issues/30) | [PR-95](https://github.com/societyserver/sTeam/pull/95) |
 | Change gothrough to enter and allow them to enter rooms as well. | | X | [Issue-96](https://github.com/societyserver/sTeam/issues/96) | [PR-99](https://github.com/societyserver/sTeam/pull/99)
 | Change the output of look command and show rooms and gates under the same section | | X | [Issue-100](https://github.com/societyserver/sTeam/issues/100) | [PR-101](https://github.com/societyserver/sTeam/pull/101) |
-| Make steam tools accessible from everywhere | | X | |
+| Make steam tools accessible from everywhere | | X | [Issue-126](https://github.com/societyserver/sTeam/issues/126) [Issue-128](https://github.com/societyserver/sTeam/issues/128) [Issue-130](https://github.com/societyserver/sTeam/issues/130) [Issue-134](https://github.com/societyserver/sTeam/issues/134) | [PR-127](https://github.com/societyserver/sTeam/pull/127) [PR-129](https://github.com/societyserver/sTeam/pull/129) [PR-131](https://github.com/societyserver/sTeam/pull/131) [PR-135](https://github.com/societyserver/sTeam/pull/135) |
 | Write test cases to keep the software error free. | | X | |
 | Documentation. | | X | |
 | Make changes in the Makefile for installation of sTeam.| X | |[Issue-25](https://github.com/societyserver/sTeam/issues/25) [Issue-27](https://github.com/societyserver/sTeam/issues/27)|[PR-66] (https://github.com/societyserver/sTeam/pull/66) [PR-67] (https://github.com/societyserver/sTeam/pull/67) |
