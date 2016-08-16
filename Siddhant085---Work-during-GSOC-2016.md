@@ -1,12 +1,15 @@
 ## This page gives an overview of the work done by Siddhant085 during Google Summer of code 2016.
 
-### 1. We have combined all the work into two branches gsoc2016-societyserver-devel and gsoc2016-source. The commits made by me in each branch can be seen here.
+### 1. We have combined all the work into two branches gsoc2016-societyserver-devel and gsoc2016-source.
+The commits made by me in each branch can be seen here.
 * 
 [gsoc2016-societyserver-devel](https://github.com/societyserver/sTeam/commits/gsoc2016-societyserver-devel?author=Siddhant085)
 * 
 [gsoc2016-source](https://github.com/societyserver/sTeam/commits/gsoc2016-source?author=Siddhant085)
 
-### 2. I wrote weekly blogs summarizing the work done during the week. All the blogs can be found at [blog.fossasia.org](http://blog.fossasia.org/author/siddhant-gupta/). The list in reverse chronological order is as follows.
+### 2. I wrote weekly blogs summarizing the work done during the week. 
+All the blogs can be found at [blog.fossasia.org](http://blog.fossasia.org/author/siddhant-gupta/).  
+The list in reverse chronological order is as follows.
   * [Testing, Documentation and Merging](http://blog.fossasia.org/testing-documentation-and-merging/)
   * [Writing linux commands](http://blog.fossasia.org/writing-linux-commands/)
   * [Testing Hero – II] (http://blog.fossasia.org/testing-hero-ii/)
