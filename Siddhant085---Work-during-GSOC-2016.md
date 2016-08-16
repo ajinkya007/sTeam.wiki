@@ -1,6 +1,6 @@
 ## This page gives an overview of the work done by Siddhant085 during Google Summer of code 2016.
 
-### 1. We have combined all the work into two branches gsoc2016-societyserver-devel and gsoc2016-source.
+### 1. We have combined all the work into two branches.
 The commits made by me in each branch can be seen here.
 * 
 [gsoc2016-societyserver-devel](https://github.com/societyserver/sTeam/commits/gsoc2016-societyserver-devel?author=Siddhant085)
