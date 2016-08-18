@@ -34,10 +34,10 @@ These will be implemented throughout the summer in GSOC'16
 | Write test cases to test sTeam-rest api  | ✓ | | [List of Issue's](https://github.com/societyserver/steam-rest/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20created%3A2016-07-07..2016-07-31)|[List of PR's](https://github.com/societyserver/steam-rest/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20created%3A2016-07-07..2016-07-31) |
 | Create a debian package and a docker image for easy deployment | ✓ | |[Create docker image](https://hub.docker.com/r/ajinkya007/societyserver/) | [Docker Image](https://hub.docker.com/r/ajinkya007/societyserver/) |
 | Test the web-interface| ✓ | | ✓ | ✓ |
-| Document the work done | ✓ | | | |
+| Document the work done | ✓ | | [Issue 149](https://github.com/societyserver/sTeam/issues/149) |  [sTeam Server Structure](https://github.com/societyserver/sTeam/wiki/sTeam-Server-Structure), [sTeam Server Documentation](http://societyserver.github.io/sTeam/files.html)|
 
 
-###Roadmap and Work Distribution of sTeam-web-interface for GSOC-2016
+###Roadmap and Work Distribution of sTeam-web-interface for GSOC-2016https://github.com/societyserver/sTeam/wiki/sTeam-Server-Structure
 
 These will be implemented throughout the summer in GSOC'16
 
