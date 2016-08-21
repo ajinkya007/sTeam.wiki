@@ -56,3 +56,8 @@ The list in reverse chronological order is as follows.
 | Create a debian package and a docker image for easy deployment  |[Create docker image](https://hub.docker.com/r/ajinkya007/societyserver/) | [Docker Image](https://hub.docker.com/r/ajinkya007/societyserver/) |
 | Document the work done  | [Issue 149](https://github.com/societyserver/sTeam/issues/149) |  [sTeam Server Structure](https://github.com/societyserver/sTeam/wiki/sTeam-Server-Structure), [sTeam Server Documentation](http://societyserver.github.io/sTeam/files.html)|
 | Test the web-interface | ✓ | ✓ |
+
+## Further Improvements
+
+1. sTeam command line lacks the functionality to read and set the object access permissions. sTeam function analogous to getfacl() to change the sTeam server object permisssions.
+2. sTeam debian package for easy installation of the sTeam server. The debian package is yet to be fully packaged. 
