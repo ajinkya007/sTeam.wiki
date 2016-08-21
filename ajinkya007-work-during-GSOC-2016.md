@@ -1,4 +1,42 @@
-A list of tasks covered and all the Pull requests related to each:
+## This page gives an overview of the work done by [ajinkya007](https://github.com/ajinkya007) during Google Summer of code 2016.
+A trello board was maintained throughout the course of GSOC 2016.
+> Trello Board: [sTeam](https://trello.com/b/M6DSS0BV/steam)  
+
+During the course of GSOC 2016, work was done on the [sTeam](https://github.com/societyserver/sTeam) and [sTeam-rest](https://github.com/societyserver/steam-rest) repositories. 
+### 1. The work done on the sTeam repository.
+We have combined all the work into two branches for the ease of creating a debian package.
+The commits made by me in each branch can be seen here.
+* 
+[gsoc2016-societyserver-devel](https://github.com/societyserver/sTeam/commits/gsoc2016-societyserver-devel?author=ajinkya007)
+* 
+[gsoc2016-source](https://github.com/societyserver/sTeam/commits/gsoc2016-source?author=ajinkya007)
+
+### 2. The work done on the sTeam-rest repository
+
+The push request's sent for the issue's are yet to be merged in the main repository. The list of PR's for the sTeam-rest repository.
+
+[sTeam-rest PR's](https://github.com/societyserver/steam-rest/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Aajinkya007)  
+
+
+## The weekly blogs  
+The blogs summarizing the work done during the week were published on my personal website.
+These can be found on [Weekly Blogs](http://ajinkya007.in/category/gsoc-2016/)   
+All the blogs can also be found on the [Fossasia blog](http://blog.fossasia.org/author/ajinkya-ramesh-wavare/).  
+The list in reverse chronological order is as follows.
+  * [sTeam Server Object permissions and Doxygen Documentation](http://blog.fossasia.org/steam-server-object-permissions-and-doxygen-documentation/)
+  * [sTeam Server Peer Review and Merging.](http://blog.fossasia.org/steam-server-peer-review-and-merging/)
+  * [sTeam REST API Unit Testing](http://blog.fossasia.org/steam-rest-api-unit-testing/)
+  * [sTeam API Endpoint Testing](http://blog.fossasia.org/steam-api-endpoint-testing/)
+  * [Generating Documentation and Modifying the sTeam-REST API](http://blog.fossasia.org/generating-documentation-and-modifying-the-steam-rest-api/)
+  * [sTeam REST API](http://blog.fossasia.org/steam-rest-api/)
+  * [sTeam demo](http://blog.fossasia.org/demo-tape/)
+  * [Extending sTeam shell commands](http://blog.fossasia.org/commands-at-your-service/)
+  * [Increasing utility of sTeam tools](http://blog.fossasia.org/destruction-breeds-creation/)
+  * [Improvements in sTeam shell and export script](http://blog.fossasia.org/tabs-logs-and-export/)
+  * [Enhancement of steam-shell plugin and Import from git](http://blog.fossasia.org/enhancement-of-steam-shell-plugin-and-import-from-git/)
+  * [Integrate sTeam-shell into Vi and Indentation of output](http://blog.fossasia.org/integrate-steam-shell-into-vi-and-indentation-of-output/)
+
+## A list of tasks covered and all the Pull requests related to each:
 
 | Tasks                                          | Issue | PR |
 |----------------------------------------------------------|:------:| :-------: |
