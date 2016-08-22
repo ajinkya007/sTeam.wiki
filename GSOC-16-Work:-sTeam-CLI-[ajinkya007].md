@@ -3,7 +3,7 @@
 An overview of the work done by [ajinkya007](https://github.com/ajinkya007) during Google Summer of code 2016 with FOSSASIA on its project [sTeam](http://github.com/societyserver/sTeam).
 
 The community bonding period saw the creation of a docker image and a debian package for the sTeam server. The integration of the sTeam shell into vi, improvements in the export and import to git scripts, user and group manipulation commands, sending mails through the commandline, viewing logs and the edit script modifications were done subsequently. The later part of GSOC saw that the sTeam-rest repository was restructured, unit and api-end point tests were performed. The new web interface developed was tested.   
-The code written during this period by me and siddhant and was merged and the conflicts were resolved. The merged code was tested thoroughly as no automated test integration tool supports pike programming language. Documentation was generated using Doxygen and deployed in the [gh-pages](http://societyserver.github.io/sTeam/files.html) of the sTeam server repository.
+The code written during this period by me and siddhant was merged and the conflicts were resolved. The merged code was tested thoroughly as no automated test integration tool supports pike programming language. Documentation was generated using Doxygen and deployed in the [gh-pages](http://societyserver.github.io/sTeam/files.html) of the sTeam server repository.
 
 A trello board was maintained throughout the course of GSOC 2016.
 > Trello Board: [sTeam](https://trello.com/b/M6DSS0BV/steam)  
