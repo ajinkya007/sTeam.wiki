@@ -11,7 +11,7 @@ A trello board was maintained throughout the course of GSOC 2016.
 - [Issues Resolved and Pull Requests Submitted for the same](#issues-reported-and-resolved)
 - [Commits Merged](#commits-merged)
 - [Blog Posts](#the-weekly-blogs)
-- [Scrums](##scrums)
+- [Scrums](#scrums)
 - [Further Improvements](#further-improvements)
 
 
